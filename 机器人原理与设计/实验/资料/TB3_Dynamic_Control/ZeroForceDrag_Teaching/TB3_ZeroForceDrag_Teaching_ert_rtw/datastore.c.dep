@@ -1,0 +1,5 @@
+datastore.c.o: \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/datastore.c \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/datastore.h
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/datastore.h:

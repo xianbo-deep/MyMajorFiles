@@ -1,0 +1,11 @@
+rtGetNaN.c.o: \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rtGetNaN.c \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rtGetNaN.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rtwtypes.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rt_nonfinite.h
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rtGetNaN.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rtwtypes.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/ZeroForceDrag_Teaching/TB3_ZeroForceDrag_Teaching_ert_rtw/rt_nonfinite.h:

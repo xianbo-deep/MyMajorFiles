@@ -1,0 +1,80 @@
+[
+ {
+  "sid":"TB3_PTPPTecat:27838",
+  "className":"Simulink.Annotation",
+  "icon":"TB3_PTPPTecat1",
+  "name":"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\"> <html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\"> p, li { white-space: pre-wrap; } </style></head><body align=\"left\" style=\" font-family:'Helvetica'; font-size:10px; font-weight:400; font-style:normal;\"> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; font-weight:600; color:#00b050;\">控制系统数据写入单位：</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">PosJoint                     实际位置存储单位(负载端)：1°</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">VelocJoint                  实际速度存储单位(负载端)：1°</span><span style=\" font-size:24px; color:#ff0000;\">/s</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">TorqueJoint                实际力矩存储单位(负载端)：1</span><span style=\" font-size:24px; color:#ff0000;\">n.m</span></p></body></html>",
+  "label":"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\"> <html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\"> p, li { white-space: pre-wrap; } </style></head><body align=\"left\" style=\" font-family:'Helvetica'; font-size:10px; font-weight:400; font-style:normal;\"> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; font-weight:600; color:#00b050;\">控制系统数据写入单位：</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">PosJoint                     实际位置存储单位(负载端)：1°</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">VelocJoint                  实际速度存储单位(负载端)：1°</span><span style=\" font-size:24px; color:#ff0000;\">/s</span></p> <p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">TorqueJoint                实际力矩存储单位(负载端)：1</span><span style=\" font-size:24px; color:#ff0000;\">n.m</span></p></body></html>",
+  "parent":"TB3_PTPPTecat:27801",
+  "inspector":{
+   "params":[
+    "Text",
+    "DropShadow",
+    "Interpreter",
+    "FontName",
+    "FontWeight",
+    "FontSize",
+    "FontAngle",
+    "ForegroundColor",
+    "BackgroundColor",
+    "HorizontalAlignment",
+    "UseDisplayTextAsClickCallback",
+    "ClickFcn"
+   ],
+   "values":[
+    "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body align=\"left\" style=\" font-family:'Helvetica'; font-size:10px; font-weight:400; font-style:normal;\">\n<p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; font-weight:600; color:#00b050;\">控制系统数据写入单位：</span></p>\n<p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">PosJoint                     实际位置存储单位(负载端)：1°</span></p>\n<p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">VelocJoint                  实际速度存储单位(负载端)：1°</span><span style=\" font-size:24px; color:#ff0000;\">/s</span></p>\n<p align=\"left\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:24px; color:#000000;\">TorqueJoint                实际力矩存储单位(负载端)：1</span><span style=\" font-size:24px; color:#ff0000;\">n.m</span></p></body></html>",
+    "off",
+    "rich",
+    "auto",
+    "auto",
+    -1,
+    "auto",
+    "black",
+    "white",
+    "left",
+    "off",
+    ""
+   ],
+   "tabs":[
+   ],
+   "tabs_idx":[
+   ]
+  },
+  "viewer":{
+   "jshandler":"webview/handlers/ElementHandler"
+  },
+  "obj_viewer":[
+  ],
+  "finder":[
+  ]
+ },
+ {
+  "sid":"TB3_PTPPTecat:27837",
+  "className":"System Outputs",
+  "icon":"TB3_PTPPTecat4",
+  "name":"System Outputs4",
+  "label":"System Outputs4",
+  "parent":"TB3_PTPPTecat:27801",
+  "inspector":{
+   "params":[
+    "ShowInLibBrowser"
+   ],
+   "values":[
+    "0"
+   ],
+   "tabs":[
+   ],
+   "tabs_idx":[
+   ]
+  },
+  "viewer":{
+   "jshandler":"webview/handlers/ElementHandler"
+  },
+  "obj_viewer":[
+  ],
+  "finder":{
+   "blocktype":"SubSystem",
+   "masktype":"System Outputs"
+  }
+ }
+]

@@ -1,0 +1,14 @@
+rt_nonfinite.c.o: \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rt_nonfinite.c \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rt_nonfinite.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtwtypes.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtGetNaN.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtGetInf.h
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rt_nonfinite.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtwtypes.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtGetNaN.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Kinematic_Control/TB3_PTPPTecat_ert_rtw/rtGetInf.h:

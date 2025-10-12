@@ -1,0 +1,23 @@
+.TB3_PTPPTecat0,
+.TB3_PTPPTecat1,
+.TB3_PTPPTecat2,
+.TB3_PTPPTecat3,
+.TB3_PTPPTecat4,
+.TB3_PTPPTecat5,
+.TB3_PTPPTecat6,
+.TB3_PTPPTecat7,
+.TB3_PTPPTecat8,
+.TB3_PTPPTecat9,
+.TB3_PTPPTecat10 { background-image: url('TB3_PTPPTecat_icons.png'); width: 16px; height: 16px; }
+
+.TB3_PTPPTecat0 { background-position: -0px; }
+.TB3_PTPPTecat1 { background-position: -16px; }
+.TB3_PTPPTecat2 { background-position: -32px; }
+.TB3_PTPPTecat3 { background-position: -48px; }
+.TB3_PTPPTecat4 { background-position: -64px; }
+.TB3_PTPPTecat5 { background-position: -80px; }
+.TB3_PTPPTecat6 { background-position: -96px; }
+.TB3_PTPPTecat7 { background-position: -112px; }
+.TB3_PTPPTecat8 { background-position: -128px; }
+.TB3_PTPPTecat9 { background-position: -144px; }
+.TB3_PTPPTecat10 { background-position: -160px; }

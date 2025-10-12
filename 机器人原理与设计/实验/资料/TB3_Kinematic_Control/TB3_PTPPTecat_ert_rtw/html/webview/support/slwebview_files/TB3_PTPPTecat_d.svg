@@ -1,0 +1,2397 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" display="inline" height="444.000000px" preserveAspectRatio="xMinYMin meet" viewBox="343.00 -501.00 823.00 444.00" width="823.000000px" x="0" y="0" zoomAndPan="disable">
+  <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+    <!--RAWSTRING-->
+    <g id="background" pointer-events="none">
+      <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,0,0)">
+        <path d="M344,-500 L1165,-500 L1165,-58 L344,-58 L344,-500 z" fill-rule="evenodd" vector-effect="none"/>
+      </g>
+      <!--RAWSTRING-->
+    </g>
+    <!--RAWSTRING-->
+    <g id="TB3_PTPPTecat">
+      <!--RAWSTRING-->
+      <g data-tags="area">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27196">
+          <g clip-path="none" fill="#32a15a" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,344,-455)">
+            <path d="M0,0.5 C0,0.223858 0.223858,0 0.5,0 L809.5,0 C809.776,0 810,0.223858 810,0.5 L810,4.5 C810,4.77614 809.776,5 809.5,5 L0.5,5 C0.223858,5 0,4.77614 0,4.5 L0,0.5 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip2">
+              <path d="M0,0 L810,0 L810,5 L0,5 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip2)" fill="none" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,344,-455)">
+            <path d="M0,0 L810,0 L810,5 L0,5 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="Text">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:28118">
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,976,-438)">
+            <path d="M0,0 L178,0 L178,24 L0,24 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip17">
+              <path d="M0,0 L178,0 L178,24 L0,24 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip17)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,976,-438)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="14" font-style="normal" font-weight="400" stroke="none" textLength="108.781" x="1" xml:space="preserve" y="14">ver:2.0      update</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="14" font-style="normal" font-weight="400" stroke="none" textLength="14" x="109.781" xml:space="preserve" y="14">：</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="14" font-style="normal" font-weight="400" stroke="none" textLength="50.5625" x="123.781" xml:space="preserve" y="14">2024/12</text>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="Text">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26896">
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,572,-500)">
+            <path d="M0,0 L410,0 L410,42 L0,42 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip25">
+              <path d="M0,0 L410,0 L410,42 L0,42 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip25)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,572,-500)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" textLength="392" x="1" xml:space="preserve" y="26">三轴协作机械臂运动学控制模型</text>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="Text">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27197">
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,651,-72)">
+            <path d="M0,0 L209.438,0 L209.438,14 L0,14 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip30">
+              <path d="M-309,-428 L519,-428 L519,14 L-309,14 L-309,-428 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip30)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,651,-72)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="207.438" x="1" xml:space="preserve" y="10">Copyright(c) 2024 by VSTC.All rights reserved.</text>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:226">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,522,-386)">
+            <image height="36" preserveAspectRatio="none" width="48" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAkCAYAAADPRbkKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABG0lEQVRYhe2YMY/CMAyFP1DvBjLAcCwsN/H/fxMLyzGkAwywMNhW0zTlJrAq+ZOeEmV6L3YrxSvgq9J3sffioboXe9OIDjG6AVK1bj5ktsVNda3W2QAJ2AI7le29yECva9aziXkYV2AH7FU/unrxB1wY2viBVGFCh/R8YghwKORFUl8g5m9IRSaUFdgiN38AflVe2M3fkZvPzPxUWi1kAY5vt/kaa5seaalmgPUnHb2DCOBNBPAmAngTAbyJAN5EAG8igDcRwJvFB+gYHs0ZebolfIdaACfgjPjJzMyEYBygR0YZ5TTAi7Pqgvh6GaD18rczL2wuZBW4qqcJdQvBeBrgRT2Z+7eF7Lbr78GL1my0GWDFwqfTQRAsnCfQGV87JFiaRQAAAABJRU5ErkJggg==" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,523,-385)">
+            <path d="M0,0 L37,0 L37,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip32">
+                <path d="M522.5,-385.5 L559.5,-385.5 L559.5,-360.5 L522.5,-360.5 L522.5,-385.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip32)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="526,-362 556,-362" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip33">
+                <path d="M522.5,-385.5 L559.5,-385.5 L559.5,-360.5 L522.5,-360.5 L522.5,-385.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip33)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="526,-382 556,-382" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip34">
+                <path d="M-18,-13 L19,-13 L19,12 L-18,12 L-18,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip34)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,541,-372)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="19.4062" x="-9.70312" xml:space="preserve" y="3.5">PTX</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,523,-385)">
+              <path d="M0,0 L37,0 L37,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk BlockName">
+            <defs>
+              <clipPath id="clip35">
+                <path d="M-178.5,-142 L649.5,-142 L649.5,300 L-178.5,300 L-178.5,-142 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip35)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,520.5,-358)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="40" x="1" xml:space="preserve" y="10">消息使能</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:24346">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,571,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,572,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip37">
+                <path d="M571.5,-406.5 L658.5,-406.5 L658.5,-381.5 L571.5,-381.5 L571.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip37)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-383 650,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip38">
+                <path d="M571.5,-406.5 L658.5,-406.5 L658.5,-381.5 L571.5,-381.5 L571.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip38)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-403 650,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip39">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip39)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,615,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="42.1719" x="-21.0781" xml:space="preserve" y="3.5">GUIcomd</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,572,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:24376">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,871,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,872,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip41">
+                <path d="M871.5,-406.5 L958.5,-406.5 L958.5,-381.5 L871.5,-381.5 L871.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip41)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="880,-383 950,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip42">
+                <path d="M871.5,-406.5 L958.5,-406.5 L958.5,-381.5 L871.5,-381.5 L871.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip42)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="880,-403 950,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip43">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip43)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,915,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="48.2656" x="-24.125" xml:space="preserve" y="3.5">Ethercomd</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,872,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:24414">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,771,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,772,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip45">
+                <path d="M771.5,-406.5 L858.5,-406.5 L858.5,-381.5 L771.5,-381.5 L771.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip45)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="780,-383 850,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip46">
+                <path d="M771.5,-406.5 L858.5,-406.5 L858.5,-381.5 L771.5,-381.5 L771.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip46)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="780,-403 850,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip47">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip47)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,815,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="43.25" x="-21.625" xml:space="preserve" y="3.5">Etherfeed</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,772,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26258">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,671,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,672,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip49">
+                <path d="M671.5,-406.5 L758.5,-406.5 L758.5,-381.5 L671.5,-381.5 L671.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip49)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="680,-383 750,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip50">
+                <path d="M671.5,-406.5 L758.5,-406.5 L758.5,-381.5 L671.5,-381.5 L671.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip50)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="680,-403 750,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip51">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip51)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,715,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="66" x="-33" xml:space="preserve" y="3.5">Send_GUIdata</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,672,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26260">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,571,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,572,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip53">
+                <path d="M571.5,-366.5 L658.5,-366.5 L658.5,-341.5 L571.5,-341.5 L571.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip53)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-343 650,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip54">
+                <path d="M571.5,-366.5 L658.5,-366.5 L658.5,-341.5 L571.5,-341.5 L571.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip54)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-363 650,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip55">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip55)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,615,-353)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="55.4844" x="-27.7344" xml:space="preserve" y="3.5">JointAbsPos</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,572,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26278">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,671,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,672,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip57">
+                <path d="M671.5,-366.5 L758.5,-366.5 L758.5,-341.5 L671.5,-341.5 L671.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip57)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="680,-343 750,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip58">
+                <path d="M671.5,-366.5 L758.5,-366.5 L758.5,-341.5 L671.5,-341.5 L671.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip58)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="680,-363 750,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip59">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip59)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,715,-353)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="45.5" x="-22.75" xml:space="preserve" y="3.5">JointVeloc</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,672,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26279">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,771,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,772,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip61">
+                <path d="M771.5,-366.5 L858.5,-366.5 L858.5,-341.5 L771.5,-341.5 L771.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip61)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="780,-343 850,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip62">
+                <path d="M771.5,-366.5 L858.5,-366.5 L858.5,-341.5 L771.5,-341.5 L771.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip62)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="780,-363 850,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip63">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip63)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,815,-353)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="51.5938" x="-25.7969" xml:space="preserve" y="3.5">JointTorque</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,772,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26287">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,871,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,872,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip65">
+                <path d="M871.5,-366.5 L958.5,-366.5 L958.5,-341.5 L871.5,-341.5 L871.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip65)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="880,-343 950,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip66">
+                <path d="M871.5,-366.5 L958.5,-366.5 L958.5,-341.5 L871.5,-341.5 L871.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip66)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="880,-363 950,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip67">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip67)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,915,-353)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="36.6094" x="-18.2969" xml:space="preserve" y="3.5">PosXYZ</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,872,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26311">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,971,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,972,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip69">
+                <path d="M971.5,-406.5 L1058.5,-406.5 L1058.5,-381.5 L971.5,-381.5 L971.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip69)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="980,-383 1050,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip70">
+                <path d="M971.5,-406.5 L1058.5,-406.5 L1058.5,-381.5 L971.5,-381.5 L971.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip70)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="980,-403 1050,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip71">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip71)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1015,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="24.4062" x="-12.2031" xml:space="preserve" y="3.5">Jdata</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,972,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26400">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1071,-407)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,1072,-406)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip73">
+                <path d="M1071.5,-406.5 L1158.5,-406.5 L1158.5,-381.5 L1071.5,-381.5 L1071.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip73)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="1080,-383 1150,-383" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip74">
+                <path d="M1071.5,-406.5 L1158.5,-406.5 L1158.5,-381.5 L1071.5,-381.5 L1071.5,-406.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip74)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="1080,-403 1150,-403" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip75">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip75)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1115,-393)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="33.2812" x="-16.6406" xml:space="preserve" y="3.5">Gripper</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1072,-406)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26401">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,571,-322)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,572,-321)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip77">
+                <path d="M571.5,-321.5 L658.5,-321.5 L658.5,-296.5 L571.5,-296.5 L571.5,-321.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip77)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-298 650,-298" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip78">
+                <path d="M571.5,-321.5 L658.5,-321.5 L658.5,-296.5 L571.5,-296.5 L571.5,-321.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip78)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="580,-318 650,-318" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip79">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip79)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,615,-308)">
+              <text fill="#ff42d1" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="89.8906" x="-44.9375" xml:space="preserve" y="3.5">SixAxisForceSensor</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,572,-321)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:26402">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1071,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,1072,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip81">
+                <path d="M1071.5,-366.5 L1158.5,-366.5 L1158.5,-341.5 L1071.5,-341.5 L1071.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip81)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="1080,-343 1150,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip82">
+                <path d="M1071.5,-366.5 L1158.5,-366.5 L1158.5,-341.5 L1071.5,-341.5 L1071.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip82)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="1080,-363 1150,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip83">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip83)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1115,-353)">
+              <text fill="#ff42d1" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="83.2188" x="-41.6094" xml:space="preserve" y="3.5">TorqueJointSensor</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1072,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27206">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,971,-367)">
+            <image height="36" preserveAspectRatio="none" width="98" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGIAAAAkCAYAAABypO9/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABaElEQVRoge3aPW/CMBDG8T9V2oEMMLQLSyc+DN9/LEsXljIkAwwwtMPZypvTIrkJp/b5SSdHSEiWH84gcQvgsVdPrWfJcw11aT3H6iiwA18CZW9dzrTZv+wc6tRbR4MogRWwDhWfJU8F1GGtwmuDEKDbEWvgJdRzWCXPB3CkueavWFcMFNh3QkkTxKZVkqfEzhcshDPWIQPtjlhhnbABXkNJntgJF6wTKkZ+BKWuphjEdvJt/g/xOqqxqyoZxMOcO5JxCsIJBeGEgnBCQTihIJxQEE4oCCeKe29gxBuwT6z7G977OeG+JqOOcMJrR2xD7e69kbmoI5xQEE4oCCcUhBMKwgkF4YSCcKKg+VO7wv7KK9Fw2W95Bw7YuVaMzDRBN4gaG/1oTx1InkOoI3a+3waRmjCIr0meONcUO+KEne1A/2qC7tSB5OlP+v14NcVPf//7QvKkZl+TQSzQNPiUbp4GFxEREee+AIeNZtIr+Q1qAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,972,-366)">
+            <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip85">
+                <path d="M971.5,-366.5 L1058.5,-366.5 L1058.5,-341.5 L971.5,-341.5 L971.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip85)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="980,-343 1050,-343" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip86">
+                <path d="M971.5,-366.5 L1058.5,-366.5 L1058.5,-341.5 L971.5,-341.5 L971.5,-366.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip86)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="980,-363 1050,-363" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip87">
+                <path d="M-43,-13 L44,-13 L44,12 L-43,12 L-43,-13 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip87)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1015,-353)">
+              <text fill="#ff42d1" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="51.5938" x="-25.7969" xml:space="preserve" y="3.5">JointIncPos</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,972,-366)">
+              <path d="M0,0 L87,0 L87,25 L0,25 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27725">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,343,-408)">
+            <image height="106" preserveAspectRatio="none" width="181" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALUAAABqCAYAAAD6OxBTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACxUlEQVR4nO3cMU/bUBhG4UMVMpABhnZh6cSP6f8fYWHJQgZnSIZkoMO9FiZxqqTFsfvqPNKVDSXSrXT4epUqvgFuD9a8cy9Nxb6uXee+XZ/MKPHeAYuD692VNiudY1vX5uB6MuoFcA881NXeS1PRAOt6ber3joKGz5P6AfhR1/d6labiDVjxcSzeU6b1kRnlDL3gI+rHzpKmYkFpFUrQW8rkPtKd1PeUCf0I/KxLmop2Qu8oE7rhxJsZfcePNuqnwbcpXaY9cqwpx5HeqL9dc0fSNRi14hi14hi14hi14hi14hi14hi14szG3sAJz8BLz/XljNe+D7ivS6X8Pf4rTmrFmeqkfqrr19gbGdHN2BsYyT//C+WkVhyjVhyjVhyjVhyjVhyjVhyjVpxL36d+HmQXuV6BJeWjRw0nnlOhr3Vp1Of8964+LOtaUT5XZ9RX4KQeVvusinZSbyifhtaAnNTDOnyqkJP6CpzUw+p7/ptRD8xJPaxTT+rUgIxacXyfWnGMWnGMWnGMWnGMWnGMWnGMWnGMWnEujfodH7KiiXNSK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK45RK87sL1/3/qW7kL6Qk1pxjFpxjFpxjFpxjFpxjFpxjFpxZsAe2AIN8AYsgNsxNyX1eAWWlEYbSrP7vh/sRr0GVsC8/lnvC6SRLOtaUVr9Y9Q7YEOpv53Q7fekqXijBN1O6g2l0yOHxw/q1xvKb4M0FQ2lyYYzjx/tVD48X0tTsa1r07n2Rn1DOXJ017xzL03Fvq5d575dkiRJkiSd9hueA5qUnujuLwAAAABJRU5ErkJggg==" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ff557f" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,344,-407)">
+            <path d="M0,0 L170,0 L170,95 L0,95 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip89">
+                <path d="M-85,-41 L85,-41 L85,54 L-85,54 L-85,-41 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip89)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,429,-366)">
+              <text fill="#ff42d1" fill-opacity="1" font-family="微软雅黑" font-size="12" font-style="normal" font-weight="400" stroke="none" textLength="41.3125" x="-20.6562" xml:space="preserve" y="5">System</text>
+            </g>
+            <defs>
+              <clipPath id="clip90">
+                <path d="M-85,-56 L85,-56 L85,39 L-85,39 L-85,-56 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip90)" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,429,-351)">
+              <text fill="#ff42d1" fill-opacity="1" font-family="微软雅黑" font-size="12" font-style="normal" font-weight="400" stroke="none" textLength="69.9375" x="-34.9688" xml:space="preserve" y="5">Initialization</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,344,-407)">
+              <path d="M0,0 L170,0 L170,95 L0,95 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27800">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,944,-278)">
+            <image height="170" preserveAspectRatio="none" width="231" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOcAAACqCAYAAABWMliSAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEBUlEQVR4nO3dPU8baRiF4cOKUIQiKXabNFvlx+T/l9DQ0EBhClPggi1mRkywWezExidwXdKrGT4svSDdesYYjU+SfHq2zmbnwH6txvUwO5/WT04zRPg5yfmz4+c32ix8JPfjWj47vhjneZIvSb6OazoH9muR5G48LsbPrYWZ/Dw5vyb5Z1x/j0dgv26S3ObpaeMqw/Rcc5rhOeZ5nuL8NlvAfp1naC4ZwrzPMEnXzCfnlwwT81uSf8cF7Nc0MR8yTMxFXvjj66bL2inO7wffJnxM06XsXYbL3I1x/vWWOwK2J04oJU4oJU4oJU4oJU4oJU4oJU4odXrsDbzgIsnlhuPlFo99POC+dvVefo4GH+53aXJCqdbJ+X1cP469kSM6OfYGjuQQU+4Yv8vf/jlMTiglTiglTiglTiglTiglTiglTii16+ucFwfZxft1leQ6w60oFnnh/qSwya5xbvOvUjy5HtdthvvFiJOtmZyHNd2jdJqcywx3XYNXmZyH9fzu3iYnWzM5D2vT+2KIk62YnIf10jtKwavECaW8zgmlxAmlxAmlxAmlxAmlxAmlxAmlxAmldo3zMX/oDXrhT2NyQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQilxQqnTX3zc4153AawxOaGUOKGUOKGUOKGUOKGUOKGUOKHUrq9zXhxkF/C6qyTXSW6SLJLcJ1kddUcHtmuclwfZBbzuely3Se4izjUmJ8dykyHMaXIukzwcdUcHZnLyp1hkmJiLuKzdyOTkWO7HtZwdxTljcnIsq3E9zM7FOSNOeCNe54RS4oRS4oRS4oRS4oRS4oRS4oRS4oRSu8b5GLfFhDdhckIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUIpcUKp01983ONedwGsMTmhlDihlDihlDihlDihlDihlDih1GmSVZL7JIskN0nOk3w65qbgHbtKcp2htUWG9labvnEe512S2yRn49c2PgD4Ldfjus3Q3P/G+ZBkmaHiaWJOnwP26yZDmNPkXGbobc3zy9qMHy8zVA3s1yJDW4tseVk7Tcnnzz+B/bof13J23BjnSYZL2fk6m50D+7Ua18PsfFoAAAAAfGT/AfUmzkrCCSFmAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad1" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+              <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="url(#grad1)" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,945,-277)">
+            <path d="M0,0 L220,0 L220,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk transparency">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad3" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1064.6,-224.071)">
+              <path d="M0,0 L146,0 L146,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip92">
+                <path d="M-223,-108.5 L167,-108.5 L167,263 L-223,263 L-223,-108.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip92)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1064.6,-224.071)">
+              <text fill="#ff0000" fill-opacity="1" font-family="微软雅黑" font-size="18" font-style="normal" font-weight="400" stroke="none" textLength="144" x="1" xml:space="preserve" y="20">发送数据给上位机</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad4" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-206.243)">
+              <path d="M0,0 L152.125,0 L152.125,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip93">
+                <path d="M-18,-160.5 L372,-160.5 L372,211 L-18,211 L-18,-160.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip93)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-206.243)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="50" x="1" xml:space="preserve" y="10">定时器步长</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="100.125" x="51" xml:space="preserve" y="10">Fixe-step size=0.001s,</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="10" x="8.84375" xml:space="preserve" y="22">每</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="24.4219" x="18.8438" xml:space="preserve" y="22">10ms</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="100" x="43.2656" xml:space="preserve" y="22">发送一次数据给上位机</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad5" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1049.17,-261.1)">
+              <path d="M0,0 L212,0 L212,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad6" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-142.814)">
+              <path d="M0,0 L152.125,0 L152.125,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip94">
+                <path d="M-18,-345.5 L372,-345.5 L372,26 L-18,26 L-18,-345.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip94)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-142.814)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="50" x="1" xml:space="preserve" y="10">定时器步长</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="100.125" x="51" xml:space="preserve" y="10">Fixe-step size=0.001s,</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="10" x="8.84375" xml:space="preserve" y="22">每</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="24.4219" x="18.8438" xml:space="preserve" y="22">10ms</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="100" x="43.2656" xml:space="preserve" y="22">发送一次数据给上位机</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad7" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,988.143,-245.671)">
+              <path d="M0,0 L66.625,0 L66.625,14 L0,14 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad8" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1064.26,-146.586)">
+              <path d="M0,0 L128,0 L128,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip96">
+                <path d="M-222,-334.5 L168,-334.5 L168,37 L-222,37 L-222,-334.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip96)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1064.26,-146.586)">
+              <text fill="#ff0000" fill-opacity="1" font-family="微软雅黑" font-size="18" font-style="normal" font-weight="400" stroke="none" textLength="126" x="1" xml:space="preserve" y="20">接收上位机命令</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad9" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,988.143,-182.243)">
+              <path d="M0,0 L66.625,0 L66.625,14 L0,14 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad10" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-239.5)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-239.5)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad11" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-261.1)">
+              <path d="M0,0 L50,0 L50,156 L0,156 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1023.46,-261.1)">
+              <path d="M0,0 L50,0 L50,156 L0,156 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad12" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-222.357)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-222.357)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad13" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-256.643)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-256.643)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad14" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-176.071)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-176.071)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad15" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-197.671)">
+              <path d="M0,0 L50,0 L50,156 L0,156 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1023.46,-197.671)">
+              <path d="M0,0 L50,0 L50,156 L0,156 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad16" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-158.929)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-158.929)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad17" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,994.314,-193.214)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,994.314,-193.214)">
+              <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad18" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1067,-242.929)">
+              <path d="M0,0 L106,0 L106,50 L0,50 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1067,-242.929)">
+              <path d="M0,0 L106,0 L106,50 L0,50 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad19" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1068.03,-165.786)">
+              <path d="M0,0 L105,0 L105,50 L0,50 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,1068.03,-165.786)">
+              <path d="M0,0 L105,0 L105,50 L0,50 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad22" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1067,-234.357)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad23" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M940,460 L1009,460" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad27" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-153.786)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad28" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,695 L882,695" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad32" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-170.929)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad33" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,645 L882,645" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad37" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-188.071)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad38" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,595 L882,595" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad42" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-251.5)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad43" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,410 L882,410" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad47" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(2.09939e-17,0.342857,-0.342857,2.09939e-17,1085.17,-165.786)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad48" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M940,645 L1070,645 L1070,652" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad52" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-217.214)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad53" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ff42d1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,510 L882,510" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad57" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.342857,0,0,0.342857,1023.46,-234.357)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad58" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.342857,0,0,0.342857,718.314,-392.071)">
+              <path d="M835,460 L882,460" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad63" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,945,-277)">
+              <path d="M0,0 L220,0 L220,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk BlockName">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad64" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+                <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+              </linearGradient>
+              <clipPath id="clip98">
+                <path d="M-672,-384 L156,-384 L156,58 L-672,58 L-672,-384 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip98)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1014,-116)">
+              <text fill="#e60000" fill-opacity="1" font-family="微软雅黑" font-size="16" font-style="normal" font-weight="400" stroke="none" textLength="80" x="1" xml:space="preserve" y="18">上位机通信</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27803">
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad65" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#c0c0c0"/>
+              <stop offset="1" stop-opacity="1" stop-color="#6d6d6d"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,349,-278)">
+            <image height="170" preserveAspectRatio="none" width="191" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAL8AAACqCAYAAAD88Z4uAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADzklEQVR4nO3dsU4baRiF4cPKoQhFUuw2abbKxeT29vagoXEDhSlMAQVbzIxwjNnFgLHNeR7p10xI7PyJXj5GEzE5SfJlbZ2unMOxuR/X3cr5tH4zyxD51yRna8evH7RZeE+341quHZ+N/yzJtyTfxzWdw7FZJLkZj4vxY0/CT36f/N+T/DWuP8cjHJurJNd5vGy/zzD9n5hluMY/y2P8P1YWHJuzDE0nQ/i3Gb4SPLE6+b9lmPg/kvw9Ljg208S/yzDxF3nm5s2my54p/p873ybsxnSpc5PhMmhj/H985I7gkIifWuKnlvipJX5qiZ9a4qeW+Kk12/cGnnGe5GLD8eIFr33Y4b629Vn+HIdg/e/wn7e+oclPrUOd/D/H9WvfG9mjk31vYE8+7CueyU8t8VNL/NQSP7XETy3xU0v81Nr2Pv/5TnbxeV0mmWf4VrpFnnl+DPuxbfwv+Wd5Hs3HdZ3h+0nFf0BM/t2aniEzTf5lhqcKcABM/t1af3qYyX9ATP7d2vTcSPEfCJN/t557YjAHQPzUcp+fWuKnlvipJX5qiZ9a4qeW+KklfmptG/9DPEyJT8Lkp5b4qSV+aomfWuKnlvipJX5qiZ9a4qeW+KklfmqJn1rip5b4qSV+aomfWuKnlvipJX5qiZ9a4qeW+KklfmqJn1rip5b4qSV+aomfWuKnlvipJX5qiZ9a4qeW+KklfmqJn1rip5b4qSV+aomfWuKnlvipJX5qiZ9a4qeW+Kk1e+XrHt51F7AHJj+1xE8t8VNL/NQSP7XETy3xU2vb+/znO9kF/L/LJPMkV0kW7/GG28Z/8R6/KbzCfFzXSW7e4w1Nfo7FVYbwTX7qLDJM/EX2FL/Jz77cjms5Ht/M5OdY3I/rbjy+mfip5T4/tcRPLfFTS/zUEj+1xE8t8VNL/NTaNv6HeGwJn4TJTy3xU0v81BI/tcRPLfFTS/zUEj+1xE8t8VNL/NQSP7XETy3xU0v81BI/tcRPLfFTS/zUEj+1xE8t8VNL/NQSP7XETy3xU0v81BI/tcRPLfFTS/zUEj+1xE8t8VNL/NQSP7XETy3xU0v81BI/tWavfJ3/iJqjZ/JTS/zUEj+1xE8t8VNL/NQSP7VmSe6T3CZZJLlKcpbkyz43BW9wmWSeoeVFhrbvN/3C1fhvklwnOR1/buML4MDNx3Wdoen/jP8uyTLDZ8k08aePwbG5yhD+NPmXGXp+Yv2yJ+OPlxk+a+DYLDK0u8gLL3umKb9+/Q/H5nZcy5XjxvhPMlzqrK7TlXM4Nvfjuls5nxYAAAB8fv8CiRq+ooWS9HwAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad66" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+              <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="url(#grad66)" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,350,-277)">
+            <path d="M0,0 L180,0 L180,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk transparency">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad68" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip103">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip103)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="700" stroke="none" textLength="264" x="1" xml:space="preserve" y="23">控制系统数据读取单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip104">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip104)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="53">PosJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="232.797" xml:space="preserve" y="53">实际位置存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="424.797" xml:space="preserve" y="53">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="432.781" xml:space="preserve" y="53">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="504.781" xml:space="preserve" y="53">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="512.766" xml:space="preserve" y="53">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="536.766" xml:space="preserve" y="53">1°</text>
+            </g>
+            <defs>
+              <clipPath id="clip105">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip105)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="109" x="1" xml:space="preserve" y="83">VelocJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="230.188" xml:space="preserve" y="83">实际速度存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="422.188" xml:space="preserve" y="83">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="430.172" xml:space="preserve" y="83">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="502.172" xml:space="preserve" y="83">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="510.156" xml:space="preserve" y="83">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="534.156" xml:space="preserve" y="83">1°</text>
+            </g>
+            <defs>
+              <clipPath id="clip106">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip106)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="18.6562" x="557.094" xml:space="preserve" y="83">/s</text>
+            </g>
+            <defs>
+              <clipPath id="clip107">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip107)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="125" x="1" xml:space="preserve" y="113">TorqueJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="231.531" xml:space="preserve" y="113">实际力矩存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="423.531" xml:space="preserve" y="113">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="431.516" xml:space="preserve" y="113">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="503.516" xml:space="preserve" y="113">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="511.5" xml:space="preserve" y="113">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="535.5" xml:space="preserve" y="113">1</text>
+            </g>
+            <defs>
+              <clipPath id="clip108">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip108)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="39.9844" x="548.844" xml:space="preserve" y="113">n.m</text>
+            </g>
+            <defs>
+              <clipPath id="clip109">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip109)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="201" x="1" xml:space="preserve" y="143">TorqueJointSensor</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="336" x="234.328" xml:space="preserve" y="143">扭矩传感器实际扭矩存储单位：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="570.328" xml:space="preserve" y="143">1</text>
+            </g>
+            <defs>
+              <clipPath id="clip110">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip110)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="35" x="583.672" xml:space="preserve" y="143">mV</text>
+            </g>
+            <defs>
+              <clipPath id="clip111">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip111)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="214" x="1" xml:space="preserve" y="173">SixAxisForceSensor</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="264" x="230.312" xml:space="preserve" y="173">六维力传感器存储单位：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="494.312" xml:space="preserve" y="173">1</text>
+            </g>
+            <defs>
+              <clipPath id="clip112">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip112)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="29.3438" x="507.656" xml:space="preserve" y="173">Kg</text>
+            </g>
+            <defs>
+              <clipPath id="clip113">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip113)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="48" x="537" xml:space="preserve" y="173">（前</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="585" xml:space="preserve" y="173">3</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="598.344" xml:space="preserve" y="173">个），</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="670.344" xml:space="preserve" y="173">1</text>
+            </g>
+            <defs>
+              <clipPath id="clip114">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip114)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="55.9844" x="683.688" xml:space="preserve" y="173">Kg.m</text>
+            </g>
+            <defs>
+              <clipPath id="clip115">
+                <path d="M0,0 L851,0 L851,222 L0,222 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip115)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,390.669,-196.288)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="48" x="739.672" xml:space="preserve" y="173">（后</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="787.672" xml:space="preserve" y="173">3</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad69" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,391.525,-229.365)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,391.525,-229.365)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad70" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,391.525,-221.524)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,391.525,-221.524)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad71" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,409.347,-229.65)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,409.347,-229.65)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad72" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-221.809)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,415.05,-221.809)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad73" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-221.666)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,490.614,-221.666)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad74" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,391.525,-213.682)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,391.525,-213.682)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad75" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,391.525,-206.553)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,391.525,-206.553)">
+              <path d="M0,0 L90,0 L90,26 L0,26 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad76" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-213.967)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,437.149,-213.967)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad77" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-213.967)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,415.05,-213.967)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad78" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-213.825)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,490.614,-213.825)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad79" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-206.839)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,437.149,-206.839)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad80" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-206.839)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,415.05,-206.839)">
+              <path d="M0,0 L35,0 L35,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad81" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-206.696)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,490.614,-206.696)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad82" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,419.327,-229.65)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,419.327,-229.65)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad83" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-221.809)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,437.149,-221.809)">
+              <path d="M0,0 L50,0 L50,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad84" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,449.98,-229.65)">
+              <path d="M0,0 L65,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,449.98,-229.65)">
+              <path d="M0,0 L65,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad85" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,477.782,-221.809)">
+              <path d="M0,0 L65,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,477.782,-221.809)">
+              <path d="M0,0 L65,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad86" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,464.238,-229.508)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,464.238,-229.508)">
+              <path d="M0,0 L90,0 L90,28 L0,28 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad87" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,368,-230.221)">
+              <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,368,-230.221)">
+              <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad88" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,434.297,-230.363)">
+              <path d="M0,0 L75,20 L0,40 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,434.297,-230.363)">
+              <path d="M0,0 L75,20 L0,40 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad89" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,453.545,-223.377)">
+              <path d="M0,0 L125,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,453.545,-223.377)">
+              <path d="M0,0 L125,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad90" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,454.257,-215.536)">
+              <path d="M0,0 L105,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,454.257,-215.536)">
+              <path d="M0,0 L105,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad91" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,454.257,-208.407)">
+              <path d="M0,0 L115,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,454.257,-208.407)">
+              <path d="M0,0 L115,26 L0,52 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad94" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-211.829)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad95" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1325,810 L1467,810" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad99" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-219.67)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad100" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1450,755 L1467,755" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad104" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-211.829)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad105" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M870,810 L937,810" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad109" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,477.782,-219.67)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad110" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1340,755 L1377,755" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad114" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,409.347,-227.512)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad115" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M870,700 L897,700" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad119" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,453.545,-219.67)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad120" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1150,755 L1207,755" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad124" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,490.614,-204.7)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad125" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1335,860 L1467,860" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad129" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-219.67)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad130" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M870,755 L937,755" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad134" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,454.257,-211.829)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad135" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1150,810 L1212,810" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad139" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,419.327,-227.512)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad140" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M940,700 L967,700" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad144" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,415.05,-204.7)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad145" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M870,860 L937,860" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad149" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,464.238,-227.512)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad150" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1255,700 L1282,700" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad154" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,454.257,-204.7)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad155" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1150,860 L1212,860" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad159" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-204.7)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad160" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M980,860 L1092,860" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad164" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-211.829)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad165" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M980,810 L1092,810" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad169" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,437.149,-219.67)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad170" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M980,755 L1092,755" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad174" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,434.297,-227.512)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad175" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1025,700 L1072,700" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad179" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.142574,0,0,0.142574,449.98,-227.512)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad180" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.142574,0,0,0.142574,280.317,-327.314)">
+              <path d="M1155,700 L1182,700" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad185" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,350,-277)">
+              <path d="M0,0 L180,0 L180,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk BlockName">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad186" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+              <clipPath id="clip121">
+                <path d="M-33,-384 L795,-384 L795,58 L-33,58 L-33,-384 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip121)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,375,-116)">
+              <text fill="#e60000" fill-opacity="1" font-family="微软雅黑" font-size="16" font-style="normal" font-weight="400" stroke="none" textLength="128" x="1" xml:space="preserve" y="18">获取关节反馈数据</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27801">
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad187" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+              <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,744,-278)">
+            <image height="170" preserveAspectRatio="none" width="196" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAACqCAYAAADyWOBBAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADqElEQVR4nO3dsU4baRiF4cPKoQhFUuw2abbKxezt7e1BQ+MGClOYAgq2mBlxYswGRwx2Rs8j/RqHxPKfaF594zhMzpJ82lnn9RiW4HFcD/V4Wj9YZTjxPye52Dl+/qDNwtzux7XdOb4axEWSL0m+jmt6DEuwSXI3Hjfj117EkPw4Ib4m+Wtcf45HWIKbJLd5fhvwmGFKvLDK8J7hIs9BfKsFS3CR4TxPhhjuM0yMF3pCfMkwGb4l+XtcsATTZHjIMBk2eeUvjfZdMk1BfJ99m/BxpsukuwyXUHuD+OMjdwSnThBQBAFFEFAEAUUQUAQBRRBQVsfewCsuk1ztOV694blPM+7rUEv5fZyC3T/Df+d4ERMCyqlOiO/j+ufYGzmis2Nv4EiOOhlNCCiCgCIIKIKAIggogoAiCCiHfg5xOcsulus6yTrDtyxu8sq9gDgdhwbxln9ywLP1uG4zfC+vIE6cCTGv6X5A04TYZrjzAyfKhJjX7h3jTIgTZ0LMa989RQVxwkyIeb1212lOlCCg+BwCiiCgCAKKIKAIAoogoAgCiiCgHBrEU9xAiwUzIaAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCyuoXn/f0rruAE2FCQBEEFEFAEQQUQUARBBRBQDn0c4jLWXYBP3edZJ3kJslmrhc5NIirWXYBP7ce122Su7lexITgd3GTIQYTAjJEcDceTyYIE4JjuR/XdjzOwoTgd/E4rofxOAtBQPE5BBRBQBEEFEFAEQQUQUARBBRBQDk0iKe4BQ0LZkJAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBJTVLz7Pf97OIpkQUAQBRRBQBAFFEFAEAUUQUFZJHpPcJ9kkuUlykeTTMTcF7+w6yTrD+b3JcL4/7vuFHcRdktsk5+PP7X0C/IbW47rNcJ7/bxAPSbYZypkmw/Q1WIKbDDFME2Kb4Rx/YfeSKeOPtxlKgiXYZDifN3njJdM0DXbfT8AS3I9rW8e9QZxluEzqdV6PYQkex/VQj6cFAAAAvIf/ABzQvqJzDHRWAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad188" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+              <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="url(#grad188)" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,745,-277)">
+            <path d="M0,0 L185,0 L185,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk transparency">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad190" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip126">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip126)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="700" stroke="none" textLength="264" x="1" xml:space="preserve" y="23">控制系统数据写入单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip127">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip127)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="53">PosJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="232.797" xml:space="preserve" y="53">实际位置存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="424.797" xml:space="preserve" y="53">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="432.781" xml:space="preserve" y="53">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="504.781" xml:space="preserve" y="53">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="512.766" xml:space="preserve" y="53">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="536.766" xml:space="preserve" y="53">1°</text>
+            </g>
+            <defs>
+              <clipPath id="clip128">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip128)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="109" x="1" xml:space="preserve" y="83">VelocJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="230.188" xml:space="preserve" y="83">实际速度存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="422.188" xml:space="preserve" y="83">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="430.172" xml:space="preserve" y="83">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="502.172" xml:space="preserve" y="83">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="510.156" xml:space="preserve" y="83">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="534.156" xml:space="preserve" y="83">1°</text>
+            </g>
+            <defs>
+              <clipPath id="clip129">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip129)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="18.6562" x="557.094" xml:space="preserve" y="83">/s</text>
+            </g>
+            <defs>
+              <clipPath id="clip130">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip130)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="125" x="1" xml:space="preserve" y="113">TorqueJoint</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="231.531" xml:space="preserve" y="113">实际力矩存储单位</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="423.531" xml:space="preserve" y="113">(</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="431.516" xml:space="preserve" y="113">负载端</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="503.516" xml:space="preserve" y="113">)</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="511.5" xml:space="preserve" y="113">：</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="535.5" xml:space="preserve" y="113">1</text>
+            </g>
+            <defs>
+              <clipPath id="clip131">
+                <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip131)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,763.5,-198.711)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="39.9844" x="548.844" xml:space="preserve" y="113">n.m</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad191" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.242226,0,0,0.242226,820.665,-231.896)">
+              <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.242226,0,0,0.242226,820.665,-231.896)">
+              <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad195" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,745,-277)">
+              <path d="M0,0 L185,0 L185,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk BlockName">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad196" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+              <clipPath id="clip137">
+                <path d="M-430.5,-384 L397.5,-384 L397.5,58 L-430.5,58 L-430.5,-384 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip137)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,772.5,-116)">
+              <text fill="#e60000" fill-opacity="1" font-family="微软雅黑" font-size="16" font-style="normal" font-weight="400" stroke="none" textLength="128" x="1" xml:space="preserve" y="18">发送关节控制命令</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27802">
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad197" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+              <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,544,-278)">
+            <image height="170" preserveAspectRatio="none" width="196" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAACqCAYAAADyWOBBAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADqElEQVR4nO3dsU4baRiF4cPKoQhFUuw2abbKxezt7e1BQ+MGClOYAgq2mBlxYswGRwx2Rs8j/RqHxPKfaF594zhMzpJ82lnn9RiW4HFcD/V4Wj9YZTjxPye52Dl+/qDNwtzux7XdOb4axEWSL0m+jmt6DEuwSXI3Hjfj117EkPw4Ib4m+Wtcf45HWIKbJLd5fhvwmGFKvLDK8J7hIs9BfKsFS3CR4TxPhhjuM0yMF3pCfMkwGb4l+XtcsATTZHjIMBk2eeUvjfZdMk1BfJ99m/BxpsukuwyXUHuD+OMjdwSnThBQBAFFEFAEAUUQUAQBRRBQVsfewCsuk1ztOV694blPM+7rUEv5fZyC3T/Df+d4ERMCyqlOiO/j+ufYGzmis2Nv4EiOOhlNCCiCgCIIKIKAIggogoAiCCiHfg5xOcsulus6yTrDtyxu8sq9gDgdhwbxln9ywLP1uG4zfC+vIE6cCTGv6X5A04TYZrjzAyfKhJjX7h3jTIgTZ0LMa989RQVxwkyIeb1212lOlCCg+BwCiiCgCAKKIKAIAoogoAgCiiCgHBrEU9xAiwUzIaAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCiiCgCAKKIKAIAoogoAgCyuoXn/f0rruAE2FCQBEEFEFAEQQUQUARBBRBQDn0c4jLWXYBP3edZJ3kJslmrhc5NIirWXYBP7ce122Su7lexITgd3GTIQYTAjJEcDceTyYIE4JjuR/XdjzOwoTgd/E4rofxOAtBQPE5BBRBQBEEFEFAEQQUQUARBBRBQDk0iKe4BQ0LZkJAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBBRBQBEEFEFAEQQUQUARBJTVLz7Pf97OIpkQUAQBRRBQBAFFEFAEAUUQUFZJHpPcJ9kkuUlykeTTMTcF7+w6yTrD+b3JcL4/7vuFHcRdktsk5+PP7X0C/IbW47rNcJ7/bxAPSbYZypkmw/Q1WIKbDDFME2Kb4Rx/YfeSKeOPtxlKgiXYZDifN3njJdM0DXbfT8AS3I9rW8e9QZxluEzqdV6PYQkex/VQj6cFAAAAvIf/ABzQvqJzDHRWAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad198" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+              <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="url(#grad198)" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,545,-277)">
+            <path d="M0,0 L185,0 L185,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk transparency">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad200" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip142">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip142)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="90" x="1" xml:space="preserve" y="10">控制系统算法单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip143">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip143)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="22">算法位置存储单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip144">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip144)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="14.4219" x="91" xml:space="preserve" y="22">rad</text>
+            </g>
+            <defs>
+              <clipPath id="clip145">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip145)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="34">算法速度存储单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip146">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip146)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="22.1875" x="91" xml:space="preserve" y="34">rad/s</text>
+            </g>
+            <defs>
+              <clipPath id="clip147">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip147)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="46">算法电流存储单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip148">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip148)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="6.65625" x="91" xml:space="preserve" y="46">A</text>
+            </g>
+            <defs>
+              <clipPath id="clip149">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip149)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="20" x="1" xml:space="preserve" y="58">算法</text>
+              <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="60" x="32.0625" xml:space="preserve" y="58">力存储单位：</text>
+            </g>
+            <defs>
+              <clipPath id="clip150">
+                <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip150)" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,563.5,-207.139)">
+              <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="16.6406" x="92.0625" xml:space="preserve" y="58">n.m</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad201" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.310924,0,0,0.310924,602.676,-202.164)">
+              <path d="M0,0 L85,0 L85,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,602.676,-202.164)">
+              <path d="M0,0 L85,0 L85,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad202" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e8d152" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.310924,0,0,0.310924,635.324,-227.66)">
+              <path d="M0,15 C0,6.71573 6.71573,0 15,0 L230,0 C238.284,0 245,6.71573 245,15 L245,179 C245,187.284 238.284,194 230,194 L15,194 C6.71573,194 0,187.284 0,179 L0,15 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,635.324,-227.66)">
+              <path d="M0,15 C0,6.71573 6.71573,0 15,0 L230,0 C238.284,0 245,6.71573 245,15 L245,179 C245,187.284 238.284,194 230,194 L15,194 C6.71573,194 0,187.284 0,179 L0,15 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad205" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.310924,0,0,0.310924,635.324,-197.5)">
+              <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad206" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.310924,0,0,0.310924,343.055,-363.845)">
+              <path d="M920,535 L932,535" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad211" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,545,-277)">
+              <path d="M0,0 L185,0 L185,159 L0,159 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk BlockName">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad212" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.3" stop-opacity="1" stop-color="#d4ffff"/>
+                <stop offset="1" stop-opacity="1" stop-color="#91d9d9"/>
+              </linearGradient>
+              <clipPath id="clip156">
+                <path d="M-238.5,-384 L589.5,-384 L589.5,58 L-238.5,58 L-238.5,-384 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip156)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,580.5,-116)">
+              <text fill="#e60000" fill-opacity="1" font-family="微软雅黑" font-size="16" font-style="normal" font-weight="400" stroke="none" textLength="112" x="1" xml:space="preserve" y="18">控制逻辑与算法</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+    </g>
+  </g>
+  <!--generated on windows @ 2025-04-28 19:25:13 中国标准时间-->
+</svg>

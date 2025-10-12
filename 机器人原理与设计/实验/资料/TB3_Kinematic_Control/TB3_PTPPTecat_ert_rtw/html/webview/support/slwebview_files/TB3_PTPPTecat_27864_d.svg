@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" display="inline" height="150.000000px" preserveAspectRatio="xMinYMin meet" viewBox="14.00 11.00 377.00 150.00" width="377.000000px" x="0" y="0" zoomAndPan="disable">
+  <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+    <!--RAWSTRING-->
+    <g id="background" pointer-events="none">
+      <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,0,0)">
+        <path d="M15,12 L390,12 L390,160 L15,160 L15,12 z" fill-rule="evenodd" vector-effect="none"/>
+      </g>
+      <!--RAWSTRING-->
+    </g>
+    <!--RAWSTRING-->
+    <g id="TB3_PTPPTecat:27864">
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27869">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,279,74)">
+            <image height="41" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAApCAYAAAARdIa+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB7ElEQVR4nO2cO1PCQBRGTxR1hhRYaGNjZWHpz/D/l9rY2EgRCnyAgsXdHZKQ+MAAN+53Zu5sJgPkhsPdXTLZZMBRLY5L28Iv8xCz0naMCgNM5hDIa+1wR8mKzXgOMa21rZJzYASchojbwi8FMAltEfatCYZqJZ8C5yHOQiv88gSMWQ2rc6ya1xhgY3DOSvJFKYRfcswdmOBnrLLXKFfyCKvgC+AyhPBLrOAZVsEFLZPlpu46Sr7aeprir8QueoJ1342SD3aZkdgPkpwAkpwAkpwAkpwAkpwAkpwAkpwAg30n8A1LYAF8AO/Yn/9Ry2vvgPuG9v4Hx7nGLipMgRfsKtJHOP4mOXeZ3yY5VPAuOQMOQxzTwQm38K97tL6dXLbvBPqI90ruA9vqXTqjb5Xs/gv1iPdK/s3E6y8stvCZbvAkeUlVarwp7Q2b8b6GuNnCscfYjHqG/ZgW/KNew5PkLMQBltfJL99/FeK247y6Ym/59W1MFhsgyQkgyQkgyQkgyQkgyQkgyQkwYHX3fYHdu5ujFY194AF4xJwVtCx2g6rkCXblp7z0QvjlMcQYc/el5KZlFnGf8Etc8BYreYp5W6PeXUN16YXwS33p6rfddaza+vgs/NK0CL1RcoYeJ9FXfvw4CSGEEEIIsSM+AfxjkmrhT2ObAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,75)">
+            <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip2">
+                <path d="M279.5,74.5 L389.5,74.5 L389.5,104.5 L279.5,104.5 L279.5,74.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip2)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,102 379,102" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip3">
+                <path d="M279.5,74.5 L389.5,74.5 L389.5,104.5 L279.5,104.5 L279.5,74.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip3)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,78 379,78" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip4">
+                <path d="M-55,-15 L55,-15 L55,15 L-55,15 L-55,-15 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip4)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,335,90)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="86.5156" x="-43.25" xml:space="preserve" y="3.5">Send_GUIdata(4:6)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,280,75)">
+              <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip5">
+                <path d="M-258,-82 L124,-82 L124,73 L-258,73 L-258,-82 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip5)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,271,92)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="5" x="1" xml:space="preserve" y="9">3</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27870">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,279,129)">
+            <image height="41" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAApCAYAAAARdIa+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB7ElEQVR4nO2cO1PCQBRGTxR1hhRYaGNjZWHpz/D/l9rY2EgRCnyAgsXdHZKQ+MAAN+53Zu5sJgPkhsPdXTLZZMBRLY5L28Iv8xCz0naMCgNM5hDIa+1wR8mKzXgOMa21rZJzYASchojbwi8FMAltEfatCYZqJZ8C5yHOQiv88gSMWQ2rc6ya1xhgY3DOSvJFKYRfcswdmOBnrLLXKFfyCKvgC+AyhPBLrOAZVsEFLZPlpu46Sr7aeprir8QueoJ1342SD3aZkdgPkpwAkpwAkpwAkpwAkpwAkpwAkpwAg30n8A1LYAF8AO/Yn/9Ry2vvgPuG9v4Hx7nGLipMgRfsKtJHOP4mOXeZ3yY5VPAuOQMOQxzTwQm38K97tL6dXLbvBPqI90ruA9vqXTqjb5Xs/gv1iPdK/s3E6y8stvCZbvAkeUlVarwp7Q2b8b6GuNnCscfYjHqG/ZgW/KNew5PkLMQBltfJL99/FeK247y6Ym/59W1MFhsgyQkgyQkgyQkgyQkgyQkgyQkwYHX3fYHdu5ujFY194AF4xJwVtCx2g6rkCXblp7z0QvjlMcQYc/el5KZlFnGf8Etc8BYreYp5W6PeXUN16YXwS33p6rfddaza+vgs/NK0CL1RcoYeJ9FXfvw4CSGEEEIIsSM+AfxjkmrhT2ObAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,130)">
+            <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip7">
+                <path d="M279.5,129.5 L389.5,129.5 L389.5,159.5 L279.5,159.5 L279.5,129.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip7)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,157 379,157" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip8">
+                <path d="M279.5,129.5 L389.5,129.5 L389.5,159.5 L279.5,159.5 L279.5,129.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip8)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,133 379,133" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip9">
+                <path d="M-55,-15 L55,-15 L55,15 L-55,15 L-55,-15 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip9)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,335,145)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="86.5156" x="-43.25" xml:space="preserve" y="3.5">Send_GUIdata(7:9)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,280,130)">
+              <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip10">
+                <path d="M-258,-137 L124,-137 L124,18 L-258,18 L-258,-137 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip10)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,271,147)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="5" x="1" xml:space="preserve" y="9">3</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27865">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,14,11)">
+            <image height="47" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAAvCAYAAADHLWWjAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACAUlEQVR4nO2cP3PaQBBHnxzszFgFLuzGTSoXKfMx8v3LuEnjJhSiwH8gxin2bpCEFNtYwMr7ezM7p9EAWvHYOyG4K4DTVpzVtoVfVimWte0cDSaYzHOgbLXnB0pW7MZ9ikWr7ZVcAlPgIkXeFn6pgHlqq7RvSzA0K/kCuEpxmVrhlz/AjM2wusKqeYsJNgaXbCRf10L4pcTcgQm+xyp7i3olT7EKvga+pRB+yRW8xCq4oudiuau7zpJv9p6m+Ci5i55j3Xen5JNDZiSOgyQHQJIDIMkBkOQASHIAJDkAkhyAybETeIUXYA08A3+xL//Tnsf+Am472ts3HOc7dlNhATxgd5Ge0/F3yXnI/HbJoYF3yQXwJcUZA5xwD5+6RxvbyRXHTmCMeK/kMbCv3mUwxlbJ7t9Qj3iv5PdceH2E9R5e0w2eJL/QlJr/lPaEXfE+pvixh2PPsCvqJfZhWvOJeg1PkosUJ1heX9/5/JsUPwfOayiOlt/YxmSxA5IcAEkOgCQHQJIDIMkBkOQASHIAJDkAkhwASQ6AJAdAkgMwYTO3tcJmxpVovZAx8Bu4w5xV9CwlAU3Jc+x31frEZuGXuxQzzN1/JXdNYs77hF/ychK5kheYty3a3TU0JzYLv7QXhnm1u85V2x6fhV+6lnjqlFygxdrGypsXaxNCCCGEEAfiH+ARknY0clv2AAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,15,12)">
+            <path d="M0,0 L110,0 L110,36 L0,36 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip12">
+                <path d="M14.5,11.5 L124.5,11.5 L124.5,47.5 L14.5,47.5 L14.5,11.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip12)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,45 114,45" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip13">
+                <path d="M14.5,11.5 L124.5,11.5 L124.5,47.5 L14.5,47.5 L14.5,11.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip13)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,16 114,16" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip14">
+                <path d="M-55,-18 L55,-18 L55,18 L-55,18 L-55,-18 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip14)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,70,30)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="84.3125" x="-42.1562" xml:space="preserve" y="3.5">JointAbsPos(2,1:3)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,15,12)">
+              <path d="M0,0 L110,0 L110,36 L0,36 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip15">
+                <path d="M-114,-6 L268,-6 L268,149 L-114,149 L-114,-6 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip15)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,127,16)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27868">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,279,14)">
+            <image height="41" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAApCAYAAAARdIa+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB7ElEQVR4nO2cO1PCQBRGTxR1hhRYaGNjZWHpz/D/l9rY2EgRCnyAgsXdHZKQ+MAAN+53Zu5sJgPkhsPdXTLZZMBRLY5L28Iv8xCz0naMCgNM5hDIa+1wR8mKzXgOMa21rZJzYASchojbwi8FMAltEfatCYZqJZ8C5yHOQiv88gSMWQ2rc6ya1xhgY3DOSvJFKYRfcswdmOBnrLLXKFfyCKvgC+AyhPBLrOAZVsEFLZPlpu46Sr7aeprir8QueoJ1342SD3aZkdgPkpwAkpwAkpwAkpwAkpwAkpwAkpwAg30n8A1LYAF8AO/Yn/9Ry2vvgPuG9v4Hx7nGLipMgRfsKtJHOP4mOXeZ3yY5VPAuOQMOQxzTwQm38K97tL6dXLbvBPqI90ruA9vqXTqjb5Xs/gv1iPdK/s3E6y8stvCZbvAkeUlVarwp7Q2b8b6GuNnCscfYjHqG/ZgW/KNew5PkLMQBltfJL99/FeK247y6Ym/59W1MFhsgyQkgyQkgyQkgyQkgyQkgyQkwYHX3fYHdu5ujFY194AF4xJwVtCx2g6rkCXblp7z0QvjlMcQYc/el5KZlFnGf8Etc8BYreYp5W6PeXUN16YXwS33p6rfddaza+vgs/NK0CL1RcoYeJ9FXfvw4CSGEEEIIsSM+AfxjkmrhT2ObAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,15)">
+            <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip17">
+                <path d="M279.5,14.5 L389.5,14.5 L389.5,44.5 L279.5,44.5 L279.5,14.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip17)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,42 379,42" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip18">
+                <path d="M279.5,14.5 L389.5,14.5 L389.5,44.5 L279.5,44.5 L279.5,14.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip18)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="291,18 379,18" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip19">
+                <path d="M-55,-15 L55,-15 L55,15 L-55,15 L-55,-15 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip19)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,335,30)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="86.5156" x="-43.25" xml:space="preserve" y="3.5">Send_GUIdata(1:3)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,280,15)">
+              <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip20">
+                <path d="M-258,-22 L124,-22 L124,133 L-258,133 L-258,-22 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip20)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,271,32)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="5" x="1" xml:space="preserve" y="9">3</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27867">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,14,70)">
+            <image height="49" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAAxCAYAAAD+8QZIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACB0lEQVR4nO2cvXLaUBBGjxzszFgFLuzGTSoXKfMYef8ybtK4CYUo8A/EOMXeO0hCim0sYOX9zszO1WgArTjsldBIWwCnrTirLQu/rFIsa8s5GkwwmedA2RrPD5Ss2I37FIvW2Cu5BKbARYq8LPxSAfM0VmndlmBoVvIFcJXiMo3CL3+AGZvD6gqr5i0m2DG4ZCP5uhbCLyXmDkzwPVbZW9QreYpV8DXwLYXwS67gJVbBFT0ny13TdZZ8s/c0xUfJU/Qcm747JZ8cMiNxHCQ5AJIcAEkOgCQHQJIDIMkBkOQATI6dwCu8AGvgGfiL/fmf9rz2F3DbMd6+YTvfsYsKC+ABu4r0nLa/S85D5rdLDg28Sy6ALynOGGCHe/jUM9rYdq44dgJjxHslj4F9zS6DMbZKdv+FesR7Jb/nxOsjrPfwmW7wJPmFptR8U9oTdsb7mOLHHrY9w86ol9iPac0nmjU8SS5SnGB5fX3n+29S/Bw4r6E4Wn5jOyaLHZDkAEhyACQ5AJIcAEkOgCQHQJIDIMkBkOQASHIAJDkAkhwASQ6AJAdgwuYp9Qp7xrVEnX/GwG/gDnNW0dMUBpqS59gdEvUWBcIvdylmmLv/Su5qR5DXCb/kxjC5kheYty3a0zU0WxQIv7RbPL06XeeqbR+fhV+6mrV1Si5Q28Wx8ua2i0IIIYQQ4kD8A5+gknpxtLsJAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,15,71)">
+            <path d="M0,0 L110,0 L110,38 L0,38 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip22">
+                <path d="M14.5,70.5 L124.5,70.5 L124.5,108.5 L14.5,108.5 L14.5,70.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip22)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,106 114,106" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip23">
+                <path d="M14.5,70.5 L124.5,70.5 L124.5,108.5 L14.5,108.5 L14.5,70.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip23)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,75 114,75" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip24">
+                <path d="M-55,-19 L55,-19 L55,19 L-55,19 L-55,-19 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip24)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,70,90)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="74.3281" x="-37.1562" xml:space="preserve" y="3.5">JointVeloc(2,1:3)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,15,71)">
+              <path d="M0,0 L110,0 L110,38 L0,38 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip25">
+                <path d="M-114,-66 L268,-66 L268,89 L-114,89 L-114,-66 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip25)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,127,76)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27866">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,14,129)">
+            <image height="41" preserveAspectRatio="none" width="121" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAApCAYAAAARdIa+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB7ElEQVR4nO2cO1PCQBRGTxR1hhRYaGNjZWHpz/D/l9rY2EgRCnyAgsXdHZKQ+MAAN+53Zu5sJgPkhsPdXTLZZMBRLY5L28Iv8xCz0naMCgNM5hDIa+1wR8mKzXgOMa21rZJzYASchojbwi8FMAltEfatCYZqJZ8C5yHOQiv88gSMWQ2rc6ya1xhgY3DOSvJFKYRfcswdmOBnrLLXKFfyCKvgC+AyhPBLrOAZVsEFLZPlpu46Sr7aeprir8QueoJ1342SD3aZkdgPkpwAkpwAkpwAkpwAkpwAkpwAkpwAg30n8A1LYAF8AO/Yn/9Ry2vvgPuG9v4Hx7nGLipMgRfsKtJHOP4mOXeZ3yY5VPAuOQMOQxzTwQm38K97tL6dXLbvBPqI90ruA9vqXTqjb5Xs/gv1iPdK/s3E6y8stvCZbvAkeUlVarwp7Q2b8b6GuNnCscfYjHqG/ZgW/KNew5PkLMQBltfJL99/FeK247y6Ym/59W1MFhsgyQkgyQkgyQkgyQkgyQkgyQkwYHX3fYHdu5ujFY194AF4xJwVtCx2g6rkCXblp7z0QvjlMcQYc/el5KZlFnGf8Etc8BYreYp5W6PeXUN16YXwS33p6rfddaza+vgs/NK0CL1RcoYeJ9FXfvw4CSGEEEIIsSM+AfxjkmrhT2ObAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,15,130)">
+            <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip27">
+                <path d="M14.5,129.5 L124.5,129.5 L124.5,159.5 L14.5,159.5 L14.5,129.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip27)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,157 114,157" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip28">
+                <path d="M14.5,129.5 L124.5,129.5 L124.5,159.5 L14.5,159.5 L14.5,129.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip28)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="26,133 114,133" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip29">
+                <path d="M-55,-15 L55,-15 L55,15 L-55,15 L-55,-15 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip29)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,70,145)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="80.4219" x="-40.2031" xml:space="preserve" y="3.5">JointTorque(2,1:3)</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,15,130)">
+              <path d="M0,0 L110,0 L110,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip30">
+                <path d="M-114,-121 L268,-121 L268,34 L-114,34 L-114,-121 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip30)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,127,131)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:28119">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,164,14)">
+            <image height="41" preserveAspectRatio="none" width="56" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAApCAYAAABgDOogAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABxElEQVRoge3ZaU/CQBDG8X9h8UDxikrU+P0/ncghiEitL2Y3HctRjlI7pE/SF6UlnV+m13YjwAFNlmcOxCu2mYgDWsAZcEKKjfz2CTAFZhjFBmAbuATO+Yv98MsYo9gAvACu/dLx621S4AijWId0qw3cAPfAHXALXJGi9GIKm+3gA9AFHhFsFmQOq6/B0MFn4AV4Yj3IBNYhd8wmcnPpIKdoF3j1BU6Qgk1iXWY98r8FbBu5FmcYxWaBOgHrgFOMYtcBdcxiNwXqmMLuAtSpPHZfoE4lsUUCdSqDPRRQpyjsCBgAfeAdGKp9psAPkGQPXgZQZ1usRr35/8XAp98vN2UDdVZhvxDoEOghb1kxAtJj1Y3SKK7eQrNwqu2a/+xggnRmTv4pOvLbY7bElw3cBJV3k9HY3JQB3Ae1zWNiaWcPBSwLVeqDvjIonX2BlUTp7AKsPEpnU6AplM46oFmUThaY+INOSZ835lA6jrRTAdVDPuE3cgqvLErHAd++mD7ywtv0BYWumUPpBOAYeQ1qIUVNkDGXSZSOQwoLHUyQYgcc0eRL6GCEFDziiKbPIhbnBI9qAjSMqhssHymbRNWpU6dOafkFQi6DpnR+4dsAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,15)">
+            <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk*">
+            <defs>
+              <clipPath id="clip32">
+                <path d="M0,0 L45,0 L45,30 L0,30 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip32)" fill="none" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,15)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+            <g data-tags="dvgImage">
+              <defs>
+                <clipPath id="clip37">
+                  <path d="M3,-1 L41,-1 L41,29 L3,29 L3,-1 z"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#clip37)" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,164.238,15.9141)">
+                <path d="M7.625,17.5781 L6.75,17.5781 L6.75,11.9844 C6.54167,12.1823 6.26563,12.3828 5.92188,12.5859 C5.57813,12.7891 5.27083,12.9375 5,13.0313 L5,12.1875 C5.48958,11.9583 5.91927,11.6797 6.28906,11.3516 C6.65885,11.0234 6.91667,10.7031 7.0625,10.3906 L7.625,10.3906 L7.625,17.5781 M9.875,14.0469 C9.875,13.2031 9.96094,12.5234 10.1328,12.0078 C10.3047,11.4922 10.5625,11.0938 10.9063,10.8125 C11.25,10.5313 11.6823,10.3906 12.2031,10.3906 C12.5885,10.3906 12.9245,10.4688 13.2109,10.625 C13.4974,10.7813 13.737,11.0052 13.9297,11.2969 C14.1224,11.5885 14.2708,11.9427 14.375,12.3594 C14.4792,12.776 14.5313,13.3385 14.5313,14.0469 C14.5313,14.8906 14.4453,15.5703 14.2734,16.0859 C14.1016,16.6016 13.8438,17 13.5,17.2813 C13.1563,17.5625 12.724,17.7031 12.2031,17.7031 C11.5156,17.7031 10.974,17.4531 10.5781,16.9531 C10.1094,16.3594 9.875,15.3906 9.875,14.0469 M10.7656,14.0469 C10.7656,15.224 10.9036,16.0078 11.1797,16.3984 C11.4557,16.7891 11.7969,16.9844 12.2031,16.9844 C12.6094,16.9844 12.9505,16.7891 13.2266,16.3984 C13.5026,16.0078 13.6406,15.224 13.6406,14.0469 C13.6406,12.8698 13.5026,12.0885 13.2266,11.7031 C12.9505,11.3177 12.6042,11.125 12.1875,11.125 C11.7917,11.125 11.4688,11.2917 11.2188,11.625 C10.9167,12.0625 10.7656,12.8698 10.7656,14.0469 M15.4219,14.0469 C15.4219,13.2031 15.5078,12.5234 15.6797,12.0078 C15.8516,11.4922 16.1094,11.0938 16.4531,10.8125 C16.7969,10.5313 17.2292,10.3906 17.75,10.3906 C18.1354,10.3906 18.4714,10.4688 18.7578,10.625 C19.0443,10.7813 19.2839,11.0052 19.4766,11.2969 C19.6693,11.5885 19.8177,11.9427 19.9219,12.3594 C20.026,12.776 20.0781,13.3385 20.0781,14.0469 C20.0781,14.8906 19.9922,15.5703 19.8203,16.0859 C19.6484,16.6016 19.3906,17 19.0469,17.2813 C18.7031,17.5625 18.2708,17.7031 17.75,17.7031 C17.0625,17.7031 16.5208,17.4531 16.125,16.9531 C15.6563,16.3594 15.4219,15.3906 15.4219,14.0469 M16.3125,14.0469 C16.3125,15.224 16.4505,16.0078 16.7266,16.3984 C17.0026,16.7891 17.3438,16.9844 17.75,16.9844 C18.1563,16.9844 18.4974,16.7891 18.7734,16.3984 C19.0495,16.0078 19.1875,15.224 19.1875,14.0469 C19.1875,12.8698 19.0495,12.0885 18.7734,11.7031 C18.4974,11.3177 18.151,11.125 17.7344,11.125 C17.3385,11.125 17.0156,11.2917 16.7656,11.625 C16.4635,12.0625 16.3125,12.8698 16.3125,14.0469 M20.9688,14.0469 C20.9688,13.2031 21.0547,12.5234 21.2266,12.0078 C21.3984,11.4922 21.6563,11.0938 22,10.8125 C22.3438,10.5313 22.776,10.3906 23.2969,10.3906 C23.6823,10.3906 24.0182,10.4688 24.3047,10.625 C24.5911,10.7813 24.8307,11.0052 25.0234,11.2969 C25.2161,11.5885 25.3646,11.9427 25.4688,12.3594 C25.5729,12.776 25.625,13.3385 25.625,14.0469 C25.625,14.8906 25.5391,15.5703 25.3672,16.0859 C25.1953,16.6016 24.9375,17 24.5938,17.2813 C24.25,17.5625 23.8177,17.7031 23.2969,17.7031 C22.6094,17.7031 22.0677,17.4531 21.6719,16.9531 C21.2031,16.3594 20.9688,15.3906 20.9688,14.0469 M21.8594,14.0469 C21.8594,15.224 21.9974,16.0078 22.2734,16.3984 C22.5495,16.7891 22.8906,16.9844 23.2969,16.9844 C23.7031,16.9844 24.0443,16.7891 24.3203,16.3984 C24.5964,16.0078 24.7344,15.224 24.7344,14.0469 C24.7344,12.8698 24.5964,12.0885 24.3203,11.7031 C24.0443,11.3177 23.6979,11.125 23.2813,11.125 C22.8854,11.125 22.5625,11.2917 22.3125,11.625 C22.0104,12.0625 21.8594,12.8698 21.8594,14.0469" fill-rule="nonzero" vector-effect="none"/>
+              </g>
+              <!--RAWSTRING-->
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,165,15)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip48">
+                <path d="M-199,-6 L183,-6 L183,149 L-199,149 L-199,-6 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip48)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,212,16)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip49">
+                <path d="M-128.5,-22 L253.5,-22 L253.5,133 L-128.5,133 L-128.5,-22 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip49)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,141.5,32)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="19.5" x="1" xml:space="preserve" y="9">[1x3]</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:28120">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,164,74)">
+            <image height="41" preserveAspectRatio="none" width="56" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAApCAYAAABgDOogAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABxElEQVRoge3ZaU/CQBDG8X9h8UDxikrU+P0/ncghiEitL2Y3HctRjlI7pE/SF6UlnV+m13YjwAFNlmcOxCu2mYgDWsAZcEKKjfz2CTAFZhjFBmAbuATO+Yv98MsYo9gAvACu/dLx621S4AijWId0qw3cAPfAHXALXJGi9GIKm+3gA9AFHhFsFmQOq6/B0MFn4AV4Yj3IBNYhd8wmcnPpIKdoF3j1BU6Qgk1iXWY98r8FbBu5FmcYxWaBOgHrgFOMYtcBdcxiNwXqmMLuAtSpPHZfoE4lsUUCdSqDPRRQpyjsCBgAfeAdGKp9psAPkGQPXgZQZ1usRr35/8XAp98vN2UDdVZhvxDoEOghb1kxAtJj1Y3SKK7eQrNwqu2a/+xggnRmTv4pOvLbY7bElw3cBJV3k9HY3JQB3Ae1zWNiaWcPBSwLVeqDvjIonX2BlUTp7AKsPEpnU6AplM46oFmUThaY+INOSZ835lA6jrRTAdVDPuE3cgqvLErHAd++mD7ywtv0BYWumUPpBOAYeQ1qIUVNkDGXSZSOQwoLHUyQYgcc0eRL6GCEFDziiKbPIhbnBI9qAjSMqhssHymbRNWpU6dOafkFQi6DpnR+4dsAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,75)">
+            <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk*">
+            <defs>
+              <clipPath id="clip51">
+                <path d="M0,0 L45,0 L45,30 L0,30 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip51)" fill="none" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,75)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+            <g data-tags="dvgImage">
+              <defs>
+                <clipPath id="clip56">
+                  <path d="M3,-1 L41,-1 L41,29 L3,29 L3,-1 z"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#clip56)" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,164.238,75.9141)">
+                <path d="M7.625,17.5781 L6.75,17.5781 L6.75,11.9844 C6.54167,12.1823 6.26563,12.3828 5.92188,12.5859 C5.57813,12.7891 5.27083,12.9375 5,13.0313 L5,12.1875 C5.48958,11.9583 5.91927,11.6797 6.28906,11.3516 C6.65885,11.0234 6.91667,10.7031 7.0625,10.3906 L7.625,10.3906 L7.625,17.5781 M9.875,14.0469 C9.875,13.2031 9.96094,12.5234 10.1328,12.0078 C10.3047,11.4922 10.5625,11.0938 10.9063,10.8125 C11.25,10.5313 11.6823,10.3906 12.2031,10.3906 C12.5885,10.3906 12.9245,10.4688 13.2109,10.625 C13.4974,10.7813 13.737,11.0052 13.9297,11.2969 C14.1224,11.5885 14.2708,11.9427 14.375,12.3594 C14.4792,12.776 14.5313,13.3385 14.5313,14.0469 C14.5313,14.8906 14.4453,15.5703 14.2734,16.0859 C14.1016,16.6016 13.8438,17 13.5,17.2813 C13.1563,17.5625 12.724,17.7031 12.2031,17.7031 C11.5156,17.7031 10.974,17.4531 10.5781,16.9531 C10.1094,16.3594 9.875,15.3906 9.875,14.0469 M10.7656,14.0469 C10.7656,15.224 10.9036,16.0078 11.1797,16.3984 C11.4557,16.7891 11.7969,16.9844 12.2031,16.9844 C12.6094,16.9844 12.9505,16.7891 13.2266,16.3984 C13.5026,16.0078 13.6406,15.224 13.6406,14.0469 C13.6406,12.8698 13.5026,12.0885 13.2266,11.7031 C12.9505,11.3177 12.6042,11.125 12.1875,11.125 C11.7917,11.125 11.4688,11.2917 11.2188,11.625 C10.9167,12.0625 10.7656,12.8698 10.7656,14.0469 M15.4219,14.0469 C15.4219,13.2031 15.5078,12.5234 15.6797,12.0078 C15.8516,11.4922 16.1094,11.0938 16.4531,10.8125 C16.7969,10.5313 17.2292,10.3906 17.75,10.3906 C18.1354,10.3906 18.4714,10.4688 18.7578,10.625 C19.0443,10.7813 19.2839,11.0052 19.4766,11.2969 C19.6693,11.5885 19.8177,11.9427 19.9219,12.3594 C20.026,12.776 20.0781,13.3385 20.0781,14.0469 C20.0781,14.8906 19.9922,15.5703 19.8203,16.0859 C19.6484,16.6016 19.3906,17 19.0469,17.2813 C18.7031,17.5625 18.2708,17.7031 17.75,17.7031 C17.0625,17.7031 16.5208,17.4531 16.125,16.9531 C15.6563,16.3594 15.4219,15.3906 15.4219,14.0469 M16.3125,14.0469 C16.3125,15.224 16.4505,16.0078 16.7266,16.3984 C17.0026,16.7891 17.3438,16.9844 17.75,16.9844 C18.1563,16.9844 18.4974,16.7891 18.7734,16.3984 C19.0495,16.0078 19.1875,15.224 19.1875,14.0469 C19.1875,12.8698 19.0495,12.0885 18.7734,11.7031 C18.4974,11.3177 18.151,11.125 17.7344,11.125 C17.3385,11.125 17.0156,11.2917 16.7656,11.625 C16.4635,12.0625 16.3125,12.8698 16.3125,14.0469 M20.9688,14.0469 C20.9688,13.2031 21.0547,12.5234 21.2266,12.0078 C21.3984,11.4922 21.6563,11.0938 22,10.8125 C22.3438,10.5313 22.776,10.3906 23.2969,10.3906 C23.6823,10.3906 24.0182,10.4688 24.3047,10.625 C24.5911,10.7813 24.8307,11.0052 25.0234,11.2969 C25.2161,11.5885 25.3646,11.9427 25.4688,12.3594 C25.5729,12.776 25.625,13.3385 25.625,14.0469 C25.625,14.8906 25.5391,15.5703 25.3672,16.0859 C25.1953,16.6016 24.9375,17 24.5938,17.2813 C24.25,17.5625 23.8177,17.7031 23.2969,17.7031 C22.6094,17.7031 22.0677,17.4531 21.6719,16.9531 C21.2031,16.3594 20.9688,15.3906 20.9688,14.0469 M21.8594,14.0469 C21.8594,15.224 21.9974,16.0078 22.2734,16.3984 C22.5495,16.7891 22.8906,16.9844 23.2969,16.9844 C23.7031,16.9844 24.0443,16.7891 24.3203,16.3984 C24.5964,16.0078 24.7344,15.224 24.7344,14.0469 C24.7344,12.8698 24.5964,12.0885 24.3203,11.7031 C24.0443,11.3177 23.6979,11.125 23.2813,11.125 C22.8854,11.125 22.5625,11.2917 22.3125,11.625 C22.0104,12.0625 21.8594,12.8698 21.8594,14.0469" fill-rule="nonzero" vector-effect="none"/>
+              </g>
+              <!--RAWSTRING-->
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,165,75)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip67">
+                <path d="M-199,-66 L183,-66 L183,89 L-199,89 L-199,-66 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip67)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,212,76)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip68">
+                <path d="M-128.5,-82 L253.5,-82 L253.5,73 L-128.5,73 L-128.5,-82 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip68)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,141.5,92)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="19.5" x="1" xml:space="preserve" y="9">[1x3]</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:28121">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,164,129)">
+            <image height="41" preserveAspectRatio="none" width="56" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAApCAYAAABgDOogAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABxElEQVRoge3ZaU/CQBDG8X9h8UDxikrU+P0/ncghiEitL2Y3HctRjlI7pE/SF6UlnV+m13YjwAFNlmcOxCu2mYgDWsAZcEKKjfz2CTAFZhjFBmAbuATO+Yv98MsYo9gAvACu/dLx621S4AijWId0qw3cAPfAHXALXJGi9GIKm+3gA9AFHhFsFmQOq6/B0MFn4AV4Yj3IBNYhd8wmcnPpIKdoF3j1BU6Qgk1iXWY98r8FbBu5FmcYxWaBOgHrgFOMYtcBdcxiNwXqmMLuAtSpPHZfoE4lsUUCdSqDPRRQpyjsCBgAfeAdGKp9psAPkGQPXgZQZ1usRr35/8XAp98vN2UDdVZhvxDoEOghb1kxAtJj1Y3SKK7eQrNwqu2a/+xggnRmTv4pOvLbY7bElw3cBJV3k9HY3JQB3Ae1zWNiaWcPBSwLVeqDvjIonX2BlUTp7AKsPEpnU6AplM46oFmUThaY+INOSZ835lA6jrRTAdVDPuE3cgqvLErHAd++mD7ywtv0BYWumUPpBOAYeQ1qIUVNkDGXSZSOQwoLHUyQYgcc0eRL6GCEFDziiKbPIhbnBI9qAjSMqhssHymbRNWpU6dOafkFQi6DpnR+4dsAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,130)">
+            <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk*">
+            <defs>
+              <clipPath id="clip70">
+                <path d="M0,0 L45,0 L45,30 L0,30 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip70)" fill="none" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,130)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+            <g data-tags="dvgImage">
+              <defs>
+                <clipPath id="clip75">
+                  <path d="M3,-1 L41,-1 L41,29 L3,29 L3,-1 z"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#clip75)" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,164.238,130.914)">
+                <path d="M7.625,17.5781 L6.75,17.5781 L6.75,11.9844 C6.54167,12.1823 6.26563,12.3828 5.92188,12.5859 C5.57813,12.7891 5.27083,12.9375 5,13.0313 L5,12.1875 C5.48958,11.9583 5.91927,11.6797 6.28906,11.3516 C6.65885,11.0234 6.91667,10.7031 7.0625,10.3906 L7.625,10.3906 L7.625,17.5781 M9.875,14.0469 C9.875,13.2031 9.96094,12.5234 10.1328,12.0078 C10.3047,11.4922 10.5625,11.0938 10.9063,10.8125 C11.25,10.5313 11.6823,10.3906 12.2031,10.3906 C12.5885,10.3906 12.9245,10.4688 13.2109,10.625 C13.4974,10.7813 13.737,11.0052 13.9297,11.2969 C14.1224,11.5885 14.2708,11.9427 14.375,12.3594 C14.4792,12.776 14.5313,13.3385 14.5313,14.0469 C14.5313,14.8906 14.4453,15.5703 14.2734,16.0859 C14.1016,16.6016 13.8438,17 13.5,17.2813 C13.1563,17.5625 12.724,17.7031 12.2031,17.7031 C11.5156,17.7031 10.974,17.4531 10.5781,16.9531 C10.1094,16.3594 9.875,15.3906 9.875,14.0469 M10.7656,14.0469 C10.7656,15.224 10.9036,16.0078 11.1797,16.3984 C11.4557,16.7891 11.7969,16.9844 12.2031,16.9844 C12.6094,16.9844 12.9505,16.7891 13.2266,16.3984 C13.5026,16.0078 13.6406,15.224 13.6406,14.0469 C13.6406,12.8698 13.5026,12.0885 13.2266,11.7031 C12.9505,11.3177 12.6042,11.125 12.1875,11.125 C11.7917,11.125 11.4688,11.2917 11.2188,11.625 C10.9167,12.0625 10.7656,12.8698 10.7656,14.0469 M15.4219,14.0469 C15.4219,13.2031 15.5078,12.5234 15.6797,12.0078 C15.8516,11.4922 16.1094,11.0938 16.4531,10.8125 C16.7969,10.5313 17.2292,10.3906 17.75,10.3906 C18.1354,10.3906 18.4714,10.4688 18.7578,10.625 C19.0443,10.7813 19.2839,11.0052 19.4766,11.2969 C19.6693,11.5885 19.8177,11.9427 19.9219,12.3594 C20.026,12.776 20.0781,13.3385 20.0781,14.0469 C20.0781,14.8906 19.9922,15.5703 19.8203,16.0859 C19.6484,16.6016 19.3906,17 19.0469,17.2813 C18.7031,17.5625 18.2708,17.7031 17.75,17.7031 C17.0625,17.7031 16.5208,17.4531 16.125,16.9531 C15.6563,16.3594 15.4219,15.3906 15.4219,14.0469 M16.3125,14.0469 C16.3125,15.224 16.4505,16.0078 16.7266,16.3984 C17.0026,16.7891 17.3438,16.9844 17.75,16.9844 C18.1563,16.9844 18.4974,16.7891 18.7734,16.3984 C19.0495,16.0078 19.1875,15.224 19.1875,14.0469 C19.1875,12.8698 19.0495,12.0885 18.7734,11.7031 C18.4974,11.3177 18.151,11.125 17.7344,11.125 C17.3385,11.125 17.0156,11.2917 16.7656,11.625 C16.4635,12.0625 16.3125,12.8698 16.3125,14.0469 M20.9688,14.0469 C20.9688,13.2031 21.0547,12.5234 21.2266,12.0078 C21.3984,11.4922 21.6563,11.0938 22,10.8125 C22.3438,10.5313 22.776,10.3906 23.2969,10.3906 C23.6823,10.3906 24.0182,10.4688 24.3047,10.625 C24.5911,10.7813 24.8307,11.0052 25.0234,11.2969 C25.2161,11.5885 25.3646,11.9427 25.4688,12.3594 C25.5729,12.776 25.625,13.3385 25.625,14.0469 C25.625,14.8906 25.5391,15.5703 25.3672,16.0859 C25.1953,16.6016 24.9375,17 24.5938,17.2813 C24.25,17.5625 23.8177,17.7031 23.2969,17.7031 C22.6094,17.7031 22.0677,17.4531 21.6719,16.9531 C21.2031,16.3594 20.9688,15.3906 20.9688,14.0469 M21.8594,14.0469 C21.8594,15.224 21.9974,16.0078 22.2734,16.3984 C22.5495,16.7891 22.8906,16.9844 23.2969,16.9844 C23.7031,16.9844 24.0443,16.7891 24.3203,16.3984 C24.5964,16.0078 24.7344,15.224 24.7344,14.0469 C24.7344,12.8698 24.5964,12.0885 24.3203,11.7031 C24.0443,11.3177 23.6979,11.125 23.2813,11.125 C22.8854,11.125 22.5625,11.2917 22.3125,11.625 C22.0104,12.0625 21.8594,12.8698 21.8594,14.0469" fill-rule="nonzero" vector-effect="none"/>
+              </g>
+              <!--RAWSTRING-->
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,165,130)">
+              <path d="M0,0 L45,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip86">
+                <path d="M-128.5,-137 L253.5,-137 L253.5,18 L-128.5,18 L-128.5,-137 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip86)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,141.5,147)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="19.5" x="1" xml:space="preserve" y="9">[1x3]</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip87">
+                <path d="M-199,-121 L183,-121 L183,34 L-199,34 L-199,-121 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip87)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,212,131)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:28122">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,229,14)">
+            <image height="41" preserveAspectRatio="none" width="41" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAYAAACoYAD2AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABxElEQVRYhe3YyW7CMBCA4T8kTYGuFGhLl/d/tkpQFrGolJIeZqxYkEBKIZMDI1kcbMGXsR3GDoAQqJEdKyDJ6SstIiDWFgHBRv8CWGKMjYAL4AposI2dAFOMsSFwDdwCd0ALeAA62mLkISJkSTh8qdBQcfeKayvuEXgCmqQZNsOGSPY6QNfDPQM9BTassaHiuh7uBXgF3j2cKTZEprirQB/5hmyopjU2RNaiW48uoz3FOpApdhPpdrbDxkDdGpuF9LEh6QvfDLsL2dYxgTW2CNKFGfYvSDPsIcjSsdEeSJGokRYmsSJcPeBqgU9g4H3e6LhLD5oAP1nQYyCLYlvAh8LWwBdSXU3ZLhFPhszD1hVWQzK1AIbIdOcV21tfWPk4RSbXSHG8JJ3OCbIe+8AYmAHfOrZUZB5uyPbG6QMjYK7Yna+gYyCL4vw20H7/eJKL/Q/yWLi9Z6dDkKXhDkGWjvsL0gxXBGmO24VcIzttbo3LQiYeboT895rifKTDzTxcoD9mivORSyR7Y6QQSEiLAFOcj/SzGCAl1ATJqCluE+nW4UoRrhg1xWUh3TRX7uovIPte0kUlLlHdYarS19HnOMc5DohfMxE56Vf1zssAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,230,15)">
+            <path d="M0,0 L30,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk*">
+            <defs>
+              <clipPath id="clip89">
+                <path d="M0,0 L30,0 L30,30 L0,30 L0,0 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip89)" fill="none" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,230,15)">
+              <path d="M0,0 L30,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+            <g data-tags="dvgImage">
+              <defs>
+                <clipPath id="clip94">
+                  <path d="M6,-1 L36,-1 L36,29 L6,29 L6,-1 z"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#clip94)" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,224.492,15.9141)">
+                <path d="M10.875,15.4219 L10.875,14.5469 L13.5781,14.5469 L13.5781,15.4219 L10.875,15.4219 M17.6094,17.5781 L16.7344,17.5781 L16.7344,11.9844 C16.526,12.1823 16.25,12.3828 15.9063,12.5859 C15.5625,12.7891 15.2552,12.9375 14.9844,13.0313 L14.9844,12.1875 C15.474,11.9583 15.9036,11.6797 16.2734,11.3516 C16.6432,11.0234 16.901,10.7031 17.0469,10.3906 L17.6094,10.3906 L17.6094,17.5781" fill-rule="nonzero" vector-effect="none"/>
+              </g>
+              <!--RAWSTRING-->
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,230,15)">
+              <path d="M0,0 L30,15 L0,30 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip105">
+                <path d="M-193.5,-22 L188.5,-22 L188.5,133 L-193.5,133 L-193.5,-22 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip105)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,206.5,32)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="19.5" x="1" xml:space="preserve" y="9">[1x3]</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip106">
+                <path d="M-249,-6 L133,-6 L133,149 L-249,149 L-249,-6 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip106)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,262,16)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="62.9688" x="1" xml:space="preserve" y="9">double [1x3] D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:27866#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,145)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M125,145 L157,145" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:27867#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,90)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M125,90 L157,90" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:27865#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,165,30)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M125,30 L157,30" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:28119#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,230,30)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M210,30 L222,30" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:28120#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,90)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M210,90 L272,90" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:28121#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,145)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M210,145 L272,145" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:28122#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,280,30)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M260,30 L272,30" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+    </g>
+  </g>
+  <!--generated on windows @ 2025-04-28 19:25:14 中国标准时间-->
+</svg>

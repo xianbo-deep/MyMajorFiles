@@ -1,0 +1,11 @@
+rtGetInf.c.o: \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rtGetInf.c \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rtGetInf.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rtwtypes.h \
+ C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rt_nonfinite.h
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rtGetInf.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rtwtypes.h:
+
+C:/Users/ASUS/Desktop/simulink_model/TB3_Dynamic_Control/PID_SingleJoint3/TB3_PID_SingleJoint3ECAT_ert_rtw/rt_nonfinite.h:

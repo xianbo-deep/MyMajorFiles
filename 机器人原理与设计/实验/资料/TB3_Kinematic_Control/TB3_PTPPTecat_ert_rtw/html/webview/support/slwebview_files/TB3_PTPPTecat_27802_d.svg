@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" display="inline" height="196.000000px" preserveAspectRatio="xMinYMin meet" viewBox="708.00 437.00 478.00 196.00" width="478.000000px" x="0" y="0" zoomAndPan="disable">
+  <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+    <!--RAWSTRING-->
+    <g id="background" pointer-events="none">
+      <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,0,0)">
+        <path d="M709,438 L1185,438 L1185,632 L709,632 L709,438 z" fill-rule="evenodd" vector-effect="none"/>
+      </g>
+      <!--RAWSTRING-->
+    </g>
+    <!--RAWSTRING-->
+    <g id="TB3_PTPPTecat:27802">
+      <!--RAWSTRING-->
+      <g data-tags="Text">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27836">
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,709,504)">
+            <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip5">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip5)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="90" x="1" xml:space="preserve" y="10">控制系统算法单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip6">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip6)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="22">算法位置存储单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip7">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip7)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="14.4219" x="91" xml:space="preserve" y="22">rad</text>
+          </g>
+          <defs>
+            <clipPath id="clip8">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip8)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="34">算法速度存储单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip9">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip9)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="22.1875" x="91" xml:space="preserve" y="34">rad/s</text>
+          </g>
+          <defs>
+            <clipPath id="clip10">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip10)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="46">算法电流存储单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip11">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip11)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="6.65625" x="91" xml:space="preserve" y="46">A</text>
+          </g>
+          <defs>
+            <clipPath id="clip12">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip12)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="20" x="1" xml:space="preserve" y="58">算法</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="60" x="32.0625" xml:space="preserve" y="58">力存储单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip13">
+              <path d="M0,0 L126,0 L126,62 L0,62 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip13)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,709,504)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="16.6406" x="92.0625" xml:space="preserve" y="58">n.m</text>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27835">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,834,519)">
+            <image height="41" preserveAspectRatio="none" width="96" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAApCAYAAADKzyycAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABa0lEQVRoge3bsW7CMBSF4T9V2oEMMLQLS6e+/zOxsJQhGWCAoR2urSROUsBRuCo6n3SVCCFk+dgmw00BvCb11rmXPJdQ5859rJ4Sm+gVUCXX1YMG+4xOoY7JdTKAClgDm1DxXvLUQBOudfhsMPnQ3wEb4CPUe7hKnm/gQHuMX7BdMFBiZ35FG8C2U5KnwuYVbPJP2I4Y6O6ANbbyt8BnKMkTV/4ZW/k1Ew81Y0dQDOBr8WE+t3jsNNiRNBrAyyNHJEMKwJkCcKYAnCkAZwrAmQJwpgCclXd+v1hkFP/Xz9wf0A5wpgCcKQBnCsCZAnCmAJzd+xg6+7FL+rQDnCkAZwrAmQJwpgCcKQBnCsBZSdu5VWP9KxXqjJ5rB+yx+ayZaMyFfgAN1s/YbamTPPtQB2xe/wxgrH0ufiZ5YnNu3AFHbE4H0iMI+i11kidtT796BMXVnv4fSJ6xFzRGAyjQK0pLuPkVJREREXHyC/r1YUhAudwYAAAAAElFTkSuQmCC" y="0"/>
+          </g>
+          <g clip-path="none" fill="#6b963d" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,835,520)">
+            <path d="M0,0 L85,0 L85,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip19">
+                <path d="M834.5,519.5 L919.5,519.5 L919.5,549.5 L834.5,549.5 L834.5,519.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip19)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="843,547 911,547" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip20">
+                <path d="M834.5,519.5 L919.5,519.5 L919.5,549.5 L834.5,549.5 L834.5,519.5 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip20)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0.5,0.5)">
+              <polyline fill="none" points="843,523 911,523" vector-effect="none"/>
+            </g>
+            <defs>
+              <clipPath id="clip21">
+                <path d="M-42,-15 L43,-15 L43,15 L-42,15 L-42,-15 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip21)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,877,535)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="400" stroke="none" textLength="42.1719" x="-21.0781" xml:space="preserve" y="3.5">GUIcomd</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,835,520)">
+              <path d="M0,0 L85,0 L85,30 L0,30 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="portannotationpanel PortDataTypeString">
+            <defs>
+              <clipPath id="clip22">
+                <path d="M-213,-85 L268,-85 L268,116 L-213,116 L-213,-85 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip22)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,922,521)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="40.9688" x="1" xml:space="preserve" y="9">double D1</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27834">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,939,437)">
+            <image height="205" preserveAspectRatio="none" width="256" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAADNCAYAAABXc664AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAH3klEQVR4nO3cbVMb1xmA4VsrZBsMMY7bvNVppv3/v6nTtI3b2klMAIN4EfTDc87sYVnJqGAHzXNfM2ckQFjth+fes6slE+5uAkyBrbJmzdoqP5uUJen+rstaAJfARbMuy1qU1/xf7jKsHTHkT4FnwHZZO+XrJ0QAOgyA9JBqAK6IYT8H5sAJcFrWHDgjonC17husGtYJMfjPiGHfBfaAL8rj8/KzugPo6CMg6f7q8NcAXBAD/wE4Ag7L4zERhXl5zZ13BMuGtSOO+DvEsL8AXgKvgH0iAu4ApE9r1Q7gEDgAfgHeA78RMTghdgR32g1sjXxvSgz2LjH4r4A/AF+Vx5f0O4Cn3AxAV/4NIyDdTz2KtzuAc2K46w7gPXFAfgu8o5/FYyIUi4+9yTAAHTH8e8CXxMB/DXwHfAP8sbzh2CmAFwGlhzV2EbA9BTgg5nGXfjde5xDiGsHKnUAbgAlxRN8lhv8rYvBfA98D33JzB7DqFMAISPdzzepTgHYHsEvM7ox+F15/b86KawJtAGbEUL8gBv074AfgL8CfiZ1AHf7t8vq2NpIeTnsgndJfkH9OXIN70awagGl5/RX9rmFBhGNUDUC79X9FDPtrYvj/Shz9v2zeaAsHX/rcJvSn21vE7ru9Dgcx8BfE0J/T3zMweipQf6ke/ffpj/7fE0f+b4ko7HGzMpJ+H/Uj+uFH75fERcIzYuvf3idwNvYP1SN5PfffJ879vyEG/2viyL9H7BC6sX9E0u+ifmIHcZ5/TnwCUFe9R+BD+dmtawF1K7FHHPn/RH/R7zURgf3yJh75pcdnQr8TqBGYN+uEFfcGdEQAtokLC/vEhb766LZfevymxJzuEXNbV3vT3ugMtwFob/Ota5vxm4UkPS7tHA9X/dTulvqHPjvExwv1sT6f4dV+aRPUC4OrZvmWGoBnzXraPHfrL22OelFwbK0MwJPmsX3u0V/aHBNuzu9s8PyWeg1g2ZK0Wdaa547YNnSDVb8nabO089vO9tJPAeo9x93g0e2/tHnWmufhX/DVFxkAaTONzfHKAIz9A+2jpM2x1vx6ni8lZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmIGQErMAEiJGQApMQMgJWYApMQMgJSYAZASMwBSYgZASswASIkZACkxAyAlZgCkxAyAlJgBkBIzAFJiBkBKzABIiRkAKTEDICVmAKTEDICUmAGQEjMAUmJjAbgePEraHGvNb1de2C4GzyVtjrE5XjrPbQCuBo8GQNo8a81zByzKi9pVvydps7Tz2872YuzFHXC5YknaLGvNcwdcAOfNY/vc0wBpc1xzc34vBs9vqQGYN+useT66bZD0KC24OcvtWhmAE+BD81ifX+AuQNoE13x8lm+p1wBOgSPgsDzWdYrXAqRN0M7xcJ1yhwAcAgfA++bxiDgl8FRAerwWxJweEXNb1wEx1ycsmeEpsXWYArOynpW1XdYTYKu8ZvIJ/09IWt8V/fD/DPwE/Kusn4B3wG/lNbdMB8+nxLDPiMF/Wh7rzzr8+wHpsWiP/L8Cb4AfgX8QAfgvsRP4wJJT+RqAa+Lo3tEf6evzGTeHf9I8Svr8romBntMP/7+Bv5f1z/L1L8QpwJwlF/PbALQvmDTfX/Z1uyR9etfEUf+cOKofENv+N8Tg/41++N+Vn5+w4kJ+ewpQ7xluv76iv4toeHPBZfkfM1YWoyDdT3tPfx36E/oLfT8D/yHO83+kP/K/Ad4Sw39cfm+prcEbnpVfqgN8RQx7/f4BsA/sAc+Ji4Uzbl4kdPilh1EjsKA/CM+Jo/8wBG+Ic/535fvHxNyuvI9na/D1VXmD+uaXREHm9AF4SQRghwhA/ZSgvUBoBKT7qYPb7sTrLA53Am+Jwf+VuOJ/XF730T/oGwYAojangzetNxi4A5A+n4/tAA6IC33vicE/IuJwxh3/mnfVsE7o7wvYIQb+i7LGAtB+SiDp/uo1gHowHgbgsKx6u2+95//Ot+/fZVg7+vsCtps1dgrgDkB6OO2FwOEpwCn90NeL82v/NzzWGdYJ/Q1Bs8HyFEB6eGOnAO1asPyTOEmSJEmSJEmC/wHs9OP/JaHdYAAAAABJRU5ErkJggg==" y="0"/>
+          </g>
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad1" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+              <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="url(#grad1)" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,940,438)">
+            <path d="M0,15 C0,6.71573 6.71573,0 15,0 L230,0 C238.284,0 245,6.71573 245,15 L245,179 C245,187.284 238.284,194 230,194 L15,194 C6.71573,194 0,187.284 0,179 L0,15 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk transparency">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad3" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1002.61,600.149)">
+              <path d="M0,0 L116.394,0 L116.394,74.9406 L0,74.9406 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1002.61,600.149)">
+              <path d="M1,32 L115.394,32 L115.394,73.9406 L1,73.9406 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1002.61,600.149)">
+              <polyline fill="none" points="0,32 116.394,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad4" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1122.34,599.96)">
+              <path d="M0,0 L105,0 L105,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1122.34,599.96)">
+              <path d="M1,32 L104,32 L104,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1122.34,599.96)">
+              <polyline fill="none" points="0,32 105,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad5" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1042.76,599.96)">
+              <path d="M0,0 L105,0 L105,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1042.76,599.96)">
+              <path d="M1,32 L104,32 L104,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1042.76,599.96)">
+              <polyline fill="none" points="0,32 105,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad6" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1023.63,599.96)">
+              <path d="M0,0 L105,0 L105,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1023.63,599.96)">
+              <path d="M1,32 L104,32 L104,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1023.63,599.96)">
+              <polyline fill="none" points="0,32 105,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad7" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1045.7,564.738)">
+              <path d="M0,9.8339 C0,4.40279 4.40279,0 9.8339,0 L93.0598,0 C98.4909,0 102.894,4.40279 102.894,9.8339 L102.894,64.1052 C102.894,69.5363 98.4909,73.9391 93.0598,73.9391 L9.8339,73.9391 C4.40279,73.9391 0,69.5363 0,64.1052 L0,9.8339 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad8" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1074.45,550.231)">
+              <path d="M0,10.4679 C0,4.68663 4.68663,0 10.4679,0 L92.4258,0 C98.2071,0 102.894,4.68663 102.894,10.4679 L102.894,68.238 C102.894,74.0193 98.2071,78.7059 92.4258,78.7059 L10.4679,78.7059 C4.68663,78.7059 0,74.0193 0,68.238 L0,10.4679 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad9" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1046.18,544.376)">
+              <path d="M0,9.45254 C0,4.23204 4.23204,0 9.45254,0 L89.6345,0 C94.855,0 99.087,4.23204 99.087,9.45254 L99.087,61.6192 C99.087,66.8397 94.855,71.0717 89.6345,71.0717 L9.45254,71.0717 C4.23204,71.0717 0,66.8397 0,61.6192 L0,9.45254 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad10" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1061.89,599.96)">
+              <path d="M0,0 L110.665,0 L110.665,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1061.89,599.96)">
+              <path d="M1,32 L109.665,32 L109.665,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1061.89,599.96)">
+              <polyline fill="none" points="0,32 110.665,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad11" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1104.45,550.718)">
+              <path d="M0,9.45254 C0,4.23204 4.23204,0 9.45254,0 L89.6345,0 C94.855,0 99.087,4.23204 99.087,9.45254 L99.087,61.6192 C99.087,66.8397 94.855,71.0717 89.6345,71.0717 L9.45254,71.0717 C4.23204,71.0717 0,66.8397 0,61.6192 L0,9.45254 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad12" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1071.42,523.322)">
+              <path d="M0,10.1632 C0,4.55024 4.55024,0 10.1632,0 L129.19,0 C134.803,0 139.353,4.55024 139.353,10.1632 L139.353,66.2521 C139.353,71.8651 134.803,76.4153 129.19,76.4153 L10.1632,76.4153 C4.55024,76.4153 0,71.8651 0,66.2521 L0,10.1632 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad13" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#ae5400" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1133.69,528.507)">
+              <path d="M14,7 C14,10.866 10.866,14 7,14 C3.13401,14 0,10.866 0,7 C0,3.13401 3.13401,0 7,0 C10.866,0 14,3.13401 14,7 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1133.69,528.507)">
+              <path d="M13,7 C13,10.3137 10.3137,13 7,13 C3.68629,13 1,10.3137 1,7 C1,3.68629 3.68629,1 7,1 C10.3137,1 13,3.68629 13,7 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad14" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1072.14,486.613)">
+              <path d="M0,10.3089 C0,4.61547 4.61547,0 10.3089,0 L120.378,0 C126.072,0 130.687,4.61547 130.687,10.3089 L130.687,67.202 C130.687,72.8954 126.072,77.5109 120.378,77.5109 L10.3089,77.5109 C4.61547,77.5109 0,72.8954 0,67.202 L0,10.3089 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad15" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1081.95,599.96)">
+              <path d="M0,0 L110.665,0 L110.665,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1081.95,599.96)">
+              <path d="M1,32 L109.665,32 L109.665,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1081.95,599.96)">
+              <polyline fill="none" points="0,32 110.665,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad16" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1072.14,577.521)">
+              <path d="M0,14.8369 C0,6.64273 6.64273,0 14.8369,0 L198.193,0 C206.387,0 213.03,6.64273 213.03,14.8369 L213.03,96.7191 C213.03,104.913 206.387,111.556 198.193,111.556 L14.8369,111.556 C6.64273,111.556 0,104.913 0,96.7191 L0,14.8369 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad17" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="2" transform="matrix(0.166151,0,0,0.166151,1102.24,599.96)">
+              <path d="M0,0 L110.665,0 L110.665,75 L0,75 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(0.166151,0,0,0.166151,1102.24,599.96)">
+              <path d="M1,32 L109.665,32 L109.665,74 L1,74 L1,32 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#666666" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.4" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1102.24,599.96)">
+              <polyline fill="none" points="0,32 110.665,32" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad18" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1016.76,467.752)">
+              <path d="M0,7.98 C0,3.57277 3.57277,0 7.98,0 L82.02,0 C86.4272,0 90,3.57277 90,7.98 L90,52.02 C90,56.4272 86.4272,60 82.02,60 L7.98,60 C3.57277,60 0,56.4272 0,52.02 L0,7.98 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad19" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1072.14,506.185)">
+              <path d="M0,10.3089 C0,4.61547 4.61547,0 10.3089,0 L120.378,0 C126.072,0 130.687,4.61547 130.687,10.3089 L130.687,67.202 C130.687,72.8954 126.072,77.5109 120.378,77.5109 L10.3089,77.5109 C4.61547,77.5109 0,72.8954 0,67.202 L0,10.3089 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad20" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,986.902,467.752)">
+              <path d="M0,7.98 C0,3.57277 3.57277,0 7.98,0 L82.02,0 C86.4272,0 90,3.57277 90,7.98 L90,52.02 C90,56.4272 86.4272,60 82.02,60 L7.98,60 C3.57277,60 0,56.4272 0,52.02 L0,7.98 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad21" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1046.62,467.875)">
+              <path d="M0,9.45254 C0,4.23204 4.23204,0 9.45254,0 L89.6345,0 C94.855,0 99.087,4.23204 99.087,9.45254 L99.087,61.6192 C99.087,66.8397 94.855,71.0717 89.6345,71.0717 L9.45254,71.0717 C4.23204,71.0717 0,66.8397 0,61.6192 L0,9.45254 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad22" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="#fff5e1" fill-opacity="1" opacity="0.75" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1100.8,465.528)">
+              <path d="M0,9.91729 C0,4.44012 4.44012,0 9.91729,0 L95.9787,0 C101.456,0 105.896,4.44012 105.896,9.91729 L105.896,64.6488 C105.896,70.126 101.456,74.5661 95.9787,74.5661 L9.91729,74.5661 C4.44012,74.5661 0,70.126 0,64.6488 L0,9.91729 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad23" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+              <clipPath id="clip24">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip24)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="14" font-style="normal" font-weight="700" stroke="none" textLength="38" x="16.5" xml:space="preserve" y="14">mode</text>
+            </g>
+            <defs>
+              <clipPath id="clip27">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip27)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.7344" x="1" xml:space="preserve" y="26">%   1</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.7344" xml:space="preserve" y="26">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="13.3125" x="33.7344" xml:space="preserve" y="26">PP</text>
+            </g>
+            <defs>
+              <clipPath id="clip28">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip28)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.7344" x="1" xml:space="preserve" y="38">%   3</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.7344" xml:space="preserve" y="38">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="14" x="33.7344" xml:space="preserve" y="38">PV</text>
+            </g>
+            <defs>
+              <clipPath id="clip29">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip29)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.7344" x="1" xml:space="preserve" y="50">%   4</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.7344" xml:space="preserve" y="50">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="12.75" x="33.7344" xml:space="preserve" y="50">PT</text>
+            </g>
+            <defs>
+              <clipPath id="clip30">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip30)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.7344" x="1" xml:space="preserve" y="62">%   8</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.7344" xml:space="preserve" y="62">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="20.5312" x="33.7344" xml:space="preserve" y="62">CSP</text>
+            </g>
+            <defs>
+              <clipPath id="clip31">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip31)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.7344" x="1" xml:space="preserve" y="74">%   9</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.7344" xml:space="preserve" y="74">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="20.5312" x="33.7344" xml:space="preserve" y="74">CSV</text>
+            </g>
+            <defs>
+              <clipPath id="clip32">
+                <path d="M-199.421,-140.39 L731.844,-140.39 L731.844,798.203 L-199.421,798.203 L-199.421,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip32)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1018.35,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="22.75" x="1" xml:space="preserve" y="86">% 10</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="23.75" xml:space="preserve" y="86">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="33.75" xml:space="preserve" y="86">CST</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad24" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+              <clipPath id="clip34">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip34)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="14" font-style="normal" font-weight="700" stroke="none" textLength="37" x="16.5" xml:space="preserve" y="14">comd</text>
+            </g>
+            <defs>
+              <clipPath id="clip36">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip36)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="26">%  2</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="80" x="20.9688" xml:space="preserve" y="26">：停止关闭机械臂</text>
+            </g>
+            <defs>
+              <clipPath id="clip37">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip37)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="38">%  1</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="50" x="20.9688" xml:space="preserve" y="38">：启动抱闸</text>
+            </g>
+            <defs>
+              <clipPath id="clip38">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip38)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="50">%  3</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="70" x="20.9688" xml:space="preserve" y="50">：正解关节角度</text>
+            </g>
+            <defs>
+              <clipPath id="clip39">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip39)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="62">%  4</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="70" x="20.9688" xml:space="preserve" y="62">：逆解关节角度</text>
+            </g>
+            <defs>
+              <clipPath id="clip40">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip40)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="74">%  5</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="20.9688" xml:space="preserve" y="74">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="29.2188" x="30.9688" xml:space="preserve" y="74">GOTO</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="20" x="60.1875" xml:space="preserve" y="74">指令</text>
+            </g>
+            <defs>
+              <clipPath id="clip41">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip41)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="86">%  6</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="20.9688" xml:space="preserve" y="86">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="25.7188" x="30.9688" xml:space="preserve" y="86">PLAY</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="20" x="56.6875" xml:space="preserve" y="86">指令</text>
+            </g>
+            <defs>
+              <clipPath id="clip42">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip42)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="98">%  7</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="70" x="20.9688" xml:space="preserve" y="98">：开始示教记录</text>
+            </g>
+            <defs>
+              <clipPath id="clip43">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip43)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="110">%  8</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="70" x="20.9688" xml:space="preserve" y="110">：结束示教记录</text>
+            </g>
+            <defs>
+              <clipPath id="clip44">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip44)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="19.9688" x="1" xml:space="preserve" y="122">%  9</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="50" x="20.9688" xml:space="preserve" y="122">：开始示教</text>
+            </g>
+            <defs>
+              <clipPath id="clip45">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip45)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="25.5156" x="1" xml:space="preserve" y="134">%  10</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="50" x="26.5156" xml:space="preserve" y="134">：结束示教</text>
+            </g>
+            <defs>
+              <clipPath id="clip46">
+                <path d="M0,-140.39 L931.265,-140.39 L931.265,798.203 L0,798.203 L0,-140.39 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip46)" fill="none" opacity="0.75" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,985.218,480.144)">
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="24.9688" x="1" xml:space="preserve" y="146">%  11</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="10" x="25.9688" xml:space="preserve" y="146">：</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="28.0156" x="35.9688" xml:space="preserve" y="146">J1~J7</text>
+              <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="10" font-style="normal" font-weight="700" stroke="none" textLength="20" x="63.9844" xml:space="preserve" y="146">参数</text>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad25" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M857.475,606.616 C857.475,606.616 859.494,606.616 860.504,606.616 C861.514,606.616 862.524,606.616 863.534,606.616 C864.544,606.616 865.554,606.616 866.563,606.616 C867.573,606.616 868.583,606.616 869.593,606.616 C870.603,606.616 871.613,606.616 872.623,606.616 C873.633,606.616 874.642,606.616 875.652,606.616 C876.662,606.616 877.672,606.616 878.682,606.616 C879.692,606.616 880.702,606.616 881.712,606.616 C882.721,606.616 883.731,606.616 884.741,606.616 C885.751,606.616 886.761,606.616 887.771,606.616 C888.781,606.616 889.791,606.616 890.8,606.616 C891.81,606.616 892.82,606.616 893.83,606.616 C894.84,606.616 895.85,606.616 896.86,606.616 C897.869,606.616 898.879,606.616 899.889,606.616 C900.899,606.616 901.909,606.616 902.919,606.616 C903.929,606.616 904.939,606.616 905.948,606.616 C906.958,606.616 907.968,606.616 908.978,606.616 C909.988,606.616 910.998,606.616 912.008,606.616 C913.018,606.616 914.027,606.616 915.037,606.616 C916.047,606.616 917.057,606.616 918.067,606.616 C919.077,606.616 920.087,606.616 921.097,606.616 C922.106,606.616 923.116,606.616 924.126,606.616 C925.136,606.616 927.156,606.616 927.156,606.616" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1103.13,554.732)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1091.55,554.732)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad26" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M875.704,455.782 C875.704,455.782 882.296,455.782 885.592,455.782 C888.888,455.782 892.184,455.782 895.48,455.782 C898.776,455.782 902.072,455.782 905.368,455.782 C908.664,455.782 911.96,455.782 915.256,455.782 C918.552,455.782 921.848,455.782 925.144,455.782 C928.439,455.782 931.735,455.782 935.031,455.782 C938.327,455.782 941.623,455.782 944.919,455.782 C948.215,455.782 951.511,455.782 954.807,455.782 C958.103,455.782 961.399,455.782 964.695,455.782 C967.991,455.782 971.287,455.782 974.583,455.782 C977.879,455.782 981.175,455.782 984.471,455.782 C987.767,455.782 991.062,455.782 994.358,455.782 C997.654,455.782 1000.95,455.782 1004.25,455.782 C1007.54,455.782 1010.84,455.782 1014.13,455.782 C1017.43,455.782 1020.73,455.782 1024.02,455.782 C1027.32,455.782 1030.61,455.782 1033.91,455.782 C1037.21,455.782 1040.5,455.782 1043.8,455.782 C1047.09,455.782 1050.39,455.782 1053.69,455.782 C1056.98,455.782 1060.28,455.782 1063.57,455.782 C1066.87,455.782 1070.17,455.782 1073.46,455.782 C1076.76,455.782 1080.05,455.782 1083.35,455.782 C1086.64,455.782 1089.94,455.782 1093.24,455.782 C1096.53,455.782 1103.12,455.782 1103.12,455.782" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1132.36,529.67)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1094.58,529.67)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad27" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M953.714,812.893 C953.714,812.893 963.381,812.17 968.069,810.909 C972.757,809.648 977.366,807.7 981.842,805.327 C986.318,802.955 990.695,799.988 994.927,796.674 C999.16,793.359 1003.27,789.538 1007.24,785.439 C1011.2,781.34 1015.03,776.816 1018.7,772.078 C1022.38,767.339 1025.91,762.252 1029.28,757.008 C1032.65,751.763 1035.87,746.24 1038.92,740.612 C1041.98,734.983 1044.88,729.139 1047.63,723.235 C1050.38,717.331 1052.96,711.27 1055.4,705.188 C1057.84,699.107 1060.12,692.919 1062.26,686.745 C1064.41,680.571 1066.39,674.336 1068.25,668.143 C1070.12,661.949 1071.83,655.735 1073.43,649.583 C1075.04,643.431 1076.51,637.292 1077.88,631.231 C1079.26,625.17 1080.51,619.149 1081.7,613.216 C1082.88,607.283 1083.96,601.412 1084.99,595.632 C1086.02,589.851 1086.97,584.149 1087.9,578.535 C1088.83,572.92 1089.69,567.393 1090.57,561.946 C1091.45,556.498 1092.29,551.142 1093.18,545.85 C1094.08,540.558 1094.95,535.355 1095.92,530.196 C1096.89,525.037 1097.87,519.958 1098.99,514.896 C1100.11,509.834 1101.27,504.838 1102.62,499.827 C1103.96,494.815 1105.39,489.848 1107.05,484.828 C1108.7,479.808 1112.54,469.704 1112.54,469.704" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.154214,0.0618385,-0.0618385,0.154214,1133.93,531.984)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1107.54,589.005)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad28" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M644.75,544.287 C644.75,544.287 644.85,540.711 645.034,538.888 C645.219,537.065 645.501,535.209 645.857,533.347 C646.214,531.486 646.66,529.601 647.174,527.718 C647.688,525.835 648.284,523.938 648.942,522.05 C649.6,520.162 650.333,518.268 651.122,516.39 C651.911,514.513 652.768,512.637 653.675,510.784 C654.582,508.932 655.551,507.089 656.566,505.275 C657.58,503.461 658.65,501.663 659.761,499.901 C660.872,498.138 662.033,496.399 663.23,494.701 C664.426,493.002 665.669,491.333 666.942,489.709 C668.216,488.086 669.531,486.497 670.873,484.959 C672.215,483.421 673.594,481.923 674.997,480.48 C676.4,479.037 677.835,477.639 679.291,476.3 C680.748,474.96 682.233,473.671 683.737,472.444 C685.241,471.216 686.77,470.043 688.316,468.934 C689.862,467.826 691.429,466.775 693.012,465.792 C694.595,464.808 696.197,463.886 697.813,463.033 C699.429,462.181 701.062,461.392 702.708,460.675 C704.353,459.957 706.014,459.307 707.687,458.729 C709.359,458.15 711.046,457.641 712.744,457.205 C714.442,456.769 716.152,456.403 717.875,456.111 C719.597,455.82 721.331,455.6 723.077,455.454 C724.823,455.307 728.351,455.234 728.351,455.234" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1070.09,529.579)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1056.2,544.376)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad29" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M638.885,154.927 C638.885,154.927 638.886,161.213 638.911,164.395 C638.937,167.578 638.967,170.784 639.038,174.022 C639.108,177.259 639.196,180.525 639.333,183.821 C639.47,187.116 639.636,190.443 639.86,193.796 C640.083,197.15 640.346,200.535 640.674,203.943 C641.002,207.351 641.378,210.789 641.826,214.244 C642.274,217.7 642.779,221.183 643.361,224.675 C643.942,228.168 644.589,231.684 645.316,235.2 C646.043,238.717 646.841,242.251 647.724,245.774 C648.606,249.297 649.565,252.83 650.611,256.34 C651.657,259.85 652.783,263.361 653.997,266.834 C655.211,270.307 656.51,273.77 657.897,277.18 C659.283,280.589 660.757,283.976 662.318,287.292 C663.879,290.607 665.528,293.886 667.262,297.075 C668.997,300.263 670.82,303.398 672.726,306.423 C674.633,309.448 676.627,312.401 678.7,315.222 C680.774,318.042 682.933,320.773 685.168,323.345 C687.402,325.918 689.72,328.38 692.107,330.658 C694.494,332.937 696.961,335.082 699.49,337.016 C702.019,338.95 704.623,340.726 707.282,342.262 C709.941,343.799 712.669,345.151 715.444,346.233 C718.218,347.314 721.055,348.185 723.928,348.752 C726.802,349.319 732.684,349.634 732.684,349.634" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1070.81,512.034)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1055.23,479.683)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad30" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M617.418,154.927 C617.418,154.927 617.374,163.534 617.329,167.864 C617.285,172.194 617.205,176.53 617.152,180.907 C617.099,185.284 617.034,189.682 617.014,194.127 C616.994,198.571 616.982,203.048 617.032,207.573 C617.082,212.098 617.16,216.665 617.314,221.277 C617.467,225.89 617.667,230.55 617.955,235.251 C618.243,239.952 618.593,244.701 619.043,249.485 C619.493,254.268 620.019,259.098 620.655,263.952 C621.29,268.805 622.014,273.7 622.855,278.605 C623.696,283.509 624.637,288.447 625.701,293.377 C626.764,298.306 627.937,303.259 629.237,308.181 C630.537,313.104 631.954,318.036 633.501,322.914 C635.047,327.791 636.717,332.66 638.516,337.448 C640.316,342.235 642.243,346.993 644.299,351.639 C646.356,356.285 648.542,360.877 650.855,365.323 C653.168,369.769 655.611,374.134 658.177,378.316 C660.744,382.498 663.44,386.569 666.252,390.415 C669.065,394.262 672.005,397.963 675.053,401.398 C678.102,404.832 681.274,408.083 684.545,411.021 C687.817,413.958 691.205,416.673 694.682,419.023 C698.16,421.373 701.746,423.457 705.408,425.123 C709.071,426.789 712.833,428.141 716.657,429.02 C720.481,429.898 728.351,430.393 728.351,430.393" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1070.09,525.452)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1051.66,479.683)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad31" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M871.371,351.362 C871.371,351.362 877.386,350.976 880.351,350.299 C883.316,349.623 886.266,348.578 889.159,347.301 C892.053,346.023 894.916,344.426 897.71,342.634 C900.505,340.842 903.255,338.775 905.926,336.55 C908.598,334.324 911.213,331.865 913.741,329.28 C916.269,326.695 918.729,323.915 921.096,321.039 C923.463,318.163 925.752,315.128 927.943,312.023 C930.134,308.918 932.24,305.687 934.244,302.41 C936.249,299.133 938.16,295.759 939.97,292.36 C941.779,288.96 943.491,285.491 945.1,282.014 C946.709,278.537 948.218,275.014 949.626,271.498 C951.033,267.981 952.338,264.439 953.545,260.915 C954.753,257.391 955.857,253.859 956.869,250.354 C957.88,246.849 958.791,243.351 959.614,239.885 C960.438,236.419 961.163,232.971 961.81,229.559 C962.456,226.146 963.009,222.76 963.493,219.408 C963.977,216.057 964.373,212.738 964.711,209.45 C965.049,206.162 965.308,202.909 965.521,199.68 C965.734,196.451 965.878,193.257 965.989,190.078 C966.101,186.899 966.154,183.75 966.191,180.605 C966.228,177.459 966.22,174.338 966.212,171.203 C966.205,168.069 966.166,164.95 966.147,161.799 C966.129,158.648 966.101,152.297 966.101,152.297" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1109.6,479.246)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1093.86,512.321)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad32" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M780.881,274.145 C780.881,274.145 780.881,275.081 780.881,275.549 C780.881,276.017 780.881,276.485 780.881,276.953 C780.881,277.421 780.881,277.889 780.881,278.357 C780.881,278.825 780.881,279.292 780.881,279.76 C780.881,280.228 780.881,280.696 780.881,281.164 C780.881,281.632 780.881,282.1 780.881,282.568 C780.881,283.036 780.881,283.504 780.881,283.972 C780.881,284.439 780.881,284.907 780.881,285.375 C780.881,285.843 780.881,286.311 780.881,286.779 C780.881,287.247 780.881,287.715 780.881,288.183 C780.881,288.651 780.881,289.119 780.881,289.587 C780.881,290.054 780.881,290.522 780.881,290.99 C780.881,291.458 780.881,291.926 780.881,292.394 C780.881,292.862 780.881,293.33 780.881,293.798 C780.881,294.266 780.881,294.734 780.881,295.201 C780.881,295.669 780.881,296.137 780.881,296.605 C780.881,297.073 780.881,297.541 780.881,298.009 C780.881,298.477 780.881,298.945 780.881,299.413 C780.881,299.881 780.881,300.349 780.881,300.816 C780.881,301.284 780.881,301.752 780.881,302.22 C780.881,302.688 780.881,303.156 780.881,303.624 C780.881,304.092 780.881,304.56 780.881,305.028 C780.881,305.496 780.881,306.431 780.881,306.431" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(-0.166151,0,0,-0.166151,1078.82,504.856)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1078.82,499.491)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad33" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M317.647,123.125 C317.647,123.125 320.048,123.125 321.281,123.125 C322.515,123.125 323.778,123.125 325.05,123.125 C326.322,123.125 327.615,123.125 328.912,123.125 C330.209,123.125 331.521,123.125 332.831,123.125 C334.142,123.125 335.461,123.125 336.775,123.125 C338.089,123.125 339.407,123.125 340.716,123.125 C342.025,123.125 343.333,123.125 344.629,123.125 C345.926,123.125 347.217,123.125 348.495,123.125 C349.773,123.125 351.042,123.125 352.296,123.125 C353.551,123.125 354.794,123.125 356.022,123.125 C357.249,123.125 358.464,123.125 359.663,123.125 C360.862,123.125 362.046,123.125 363.216,123.125 C364.385,123.125 365.54,123.125 366.68,123.125 C367.821,123.125 368.947,123.125 370.061,123.125 C371.175,123.125 372.275,123.125 373.365,123.125 C374.456,123.125 375.534,123.125 376.606,123.125 C377.678,123.125 378.739,123.125 379.799,123.125 C380.858,123.125 381.909,123.125 382.964,123.125 C384.018,123.125 385.067,123.125 386.125,123.125 C387.183,123.125 388.24,123.125 389.312,123.125 C390.384,123.125 391.459,123.125 392.556,123.125 C393.653,123.125 394.758,123.125 395.893,123.125 C397.028,123.125 399.365,123.125 399.365,123.125" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1015.43,474.399)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1001.86,474.399)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad34" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M824.963,314.431 C824.963,314.431 824.963,313.496 824.963,313.028 C824.963,312.56 824.963,312.092 824.963,311.624 C824.963,311.156 824.963,310.688 824.963,310.22 C824.963,309.752 824.963,309.284 824.963,308.816 C824.963,308.349 824.963,307.881 824.963,307.413 C824.963,306.945 824.963,306.477 824.963,306.009 C824.963,305.541 824.963,305.073 824.963,304.605 C824.963,304.137 824.963,303.669 824.963,303.201 C824.963,302.734 824.963,302.266 824.963,301.798 C824.963,301.33 824.963,300.862 824.963,300.394 C824.963,299.926 824.963,299.458 824.963,298.99 C824.963,298.522 824.963,298.054 824.963,297.587 C824.963,297.119 824.963,296.651 824.963,296.183 C824.963,295.715 824.963,295.247 824.963,294.779 C824.963,294.311 824.963,293.843 824.963,293.375 C824.963,292.907 824.963,292.439 824.963,291.972 C824.963,291.504 824.963,291.036 824.963,290.568 C824.963,290.1 824.963,289.632 824.963,289.164 C824.963,288.696 824.963,288.228 824.963,287.76 C824.963,287.292 824.963,286.825 824.963,286.357 C824.963,285.889 824.963,285.421 824.963,284.953 C824.963,284.485 824.963,284.017 824.963,283.549 C824.963,283.081 824.963,282.145 824.963,282.145" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1086.15,500.821)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1086.15,506.185)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad35" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M686.169,113.119 C686.169,113.119 692.517,113.119 695.69,113.119 C698.864,113.119 702.037,113.119 705.211,113.119 C708.385,113.119 711.558,113.119 714.732,113.119 C717.906,113.119 721.079,113.119 724.253,113.119 C727.426,113.119 730.6,113.119 733.774,113.119 C736.947,113.119 740.121,113.119 743.294,113.119 C746.468,113.119 749.642,113.119 752.815,113.119 C755.989,113.119 759.163,113.119 762.336,113.119 C765.51,113.119 768.683,113.119 771.857,113.119 C775.031,113.119 778.204,113.119 781.378,113.119 C784.551,113.119 787.725,113.119 790.899,113.119 C794.072,113.119 797.246,113.119 800.42,113.119 C803.593,113.119 806.767,113.119 809.94,113.119 C813.114,113.119 816.288,113.119 819.461,113.119 C822.635,113.119 825.808,113.119 828.982,113.119 C832.156,113.119 835.329,113.119 838.503,113.119 C841.677,113.119 844.85,113.119 848.024,113.119 C851.197,113.119 854.371,113.119 857.545,113.119 C860.718,113.119 863.892,113.119 867.065,113.119 C870.239,113.119 873.413,113.119 876.586,113.119 C879.76,113.119 882.933,113.119 886.107,113.119 C889.281,113.119 892.454,113.119 895.628,113.119 C898.802,113.119 905.149,113.119 905.149,113.119" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1099.47,472.737)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1063.09,472.737)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad36" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M497.365,117.252 C497.365,117.252 499.733,117.252 500.918,117.252 C502.102,117.252 503.286,117.252 504.47,117.252 C505.655,117.252 506.839,117.252 508.023,117.252 C509.208,117.252 510.392,117.252 511.576,117.252 C512.761,117.252 513.945,117.252 515.129,117.252 C516.314,117.252 517.498,117.252 518.682,117.252 C519.867,117.252 521.051,117.252 522.235,117.252 C523.42,117.252 524.604,117.252 525.788,117.252 C526.972,117.252 528.157,117.252 529.341,117.252 C530.525,117.252 531.71,117.252 532.894,117.252 C534.078,117.252 535.263,117.252 536.447,117.252 C537.631,117.252 538.816,117.252 540,117.252 C541.184,117.252 542.369,117.252 543.553,117.252 C544.737,117.252 545.922,117.252 547.106,117.252 C548.29,117.252 549.475,117.252 550.659,117.252 C551.843,117.252 553.027,117.252 554.212,117.252 C555.396,117.252 556.58,117.252 557.765,117.252 C558.949,117.252 560.133,117.252 561.318,117.252 C562.502,117.252 563.686,117.252 564.871,117.252 C566.055,117.252 567.239,117.252 568.424,117.252 C569.608,117.252 570.792,117.252 571.977,117.252 C573.161,117.252 574.345,117.252 575.529,117.252 C576.714,117.252 579.082,117.252 579.082,117.252" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1045.29,473.423)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1031.72,473.423)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad37" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M660.5,154.927 C660.5,154.927 660.63,158.02 660.858,159.572 C661.086,161.124 661.439,162.683 661.869,164.241 C662.299,165.799 662.836,167.361 663.439,168.92 C664.042,170.478 664.736,172.039 665.484,173.592 C666.232,175.146 667.058,176.699 667.926,178.242 C668.794,179.786 669.727,181.325 670.693,182.852 C671.658,184.379 672.677,185.9 673.721,187.404 C674.764,188.908 675.85,190.403 676.953,191.877 C678.057,193.352 679.193,194.814 680.34,196.252 C681.488,197.69 682.66,199.112 683.838,200.507 C685.017,201.901 686.213,203.276 687.412,204.618 C688.61,205.961 689.821,207.28 691.031,208.564 C692.242,209.847 693.459,211.102 694.676,212.317 C695.892,213.533 697.112,214.716 698.33,215.854 C699.548,216.993 700.767,218.095 701.986,219.148 C703.205,220.2 704.423,221.212 705.643,222.17 C706.863,223.127 708.082,224.039 709.307,224.891 C710.532,225.744 711.757,226.546 712.992,227.283 C714.227,228.02 715.465,228.703 716.718,229.314 C717.972,229.926 719.231,230.477 720.513,230.953 C721.794,231.428 723.086,231.838 724.409,232.165 C725.732,232.493 727.071,232.75 728.451,232.919 C729.83,233.088 732.684,233.178 732.684,233.178" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1070.81,492.685)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1058.82,479.683)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad38" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M248.197,53.1193 C248.197,53.1193 248.197,53.8004 248.197,54.1865 C248.197,54.5726 248.197,54.9982 248.197,55.4358 C248.197,55.8734 248.197,56.3404 248.197,56.8122 C248.197,57.284 248.197,57.776 248.197,58.2664 C248.197,58.7567 248.197,59.2591 248.197,59.7544 C248.197,60.2496 248.197,60.7496 248.197,61.2378 C248.197,61.7261 248.197,62.2126 248.197,62.6838 C248.197,63.1549 248.197,63.6189 248.197,64.0648 C248.197,64.5106 248.197,64.9447 248.197,65.3589 C248.197,65.773 248.197,66.1717 248.197,66.5496 C248.197,66.9274 248.197,67.2871 248.197,67.6259 C248.197,67.9647 248.197,68.2836 248.197,68.5825 C248.197,68.8813 248.197,69.1593 248.197,69.4191 C248.197,69.679 248.197,69.9179 248.197,70.1415 C248.197,70.365 248.197,70.5686 248.197,70.7604 C248.197,70.9523 248.197,71.126 248.197,71.2925 C248.197,71.459 248.197,71.6101 248.197,71.7596 C248.197,71.909 248.197,72.0467 248.197,72.1892 C248.197,72.3316 248.197,72.4669 248.197,72.6142 C248.197,72.7615 248.197,72.9071 248.197,73.0731 C248.197,73.239 248.197,73.4096 248.197,73.6097 C248.197,73.8098 248.197,74.0219 248.197,74.2735 C248.197,74.5251 248.197,75.1193 248.197,75.1193" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(-0.166151,0,0,-0.166151,990.316,466.423)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="#4a549a" fill-opacity="1" opacity="0.75" stroke="none" stroke-opacity="0" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,990.316,462.768)">
+              <path d="M0.996903,0 C0.996903,0.550574 0.550574,0.996903 0,0.996903 C-0.550574,0.996903 -0.996903,0.550574 -0.996903,0 C-0.996903,-0.550574 -0.550574,-0.996903 0,-0.996903 C0.550574,-0.996903 0.996903,-0.550574 0.996903,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad39" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M871.371,234.417 C871.371,234.417 874.3,234.273 875.771,234.019 C877.243,233.766 878.728,233.375 880.2,232.894 C881.673,232.413 883.15,231.812 884.608,231.134 C886.067,230.457 887.521,229.675 888.95,228.829 C890.379,227.983 891.797,227.047 893.184,226.058 C894.572,225.07 895.941,224.006 897.274,222.899 C898.608,221.793 899.917,220.622 901.187,219.42 C902.457,218.217 903.697,216.962 904.894,215.683 C906.091,214.404 907.254,213.084 908.371,211.746 C909.488,210.409 910.566,209.039 911.597,207.659 C912.629,206.279 913.617,204.874 914.558,203.465 C915.498,202.056 916.394,200.63 917.24,199.203 C918.087,197.776 918.886,196.339 919.637,194.903 C920.388,193.468 921.09,192.028 921.745,190.592 C922.4,189.156 923.005,187.719 923.565,186.288 C924.124,184.856 924.635,183.427 925.102,182.003 C925.569,180.579 925.988,179.159 926.365,177.744 C926.743,176.328 927.075,174.919 927.369,173.511 C927.663,172.103 927.913,170.701 928.13,169.297 C928.346,167.894 928.522,166.495 928.67,165.091 C928.818,163.687 928.928,162.286 929.016,160.874 C929.104,159.462 929.159,158.049 929.198,156.62 C929.237,155.19 929.25,152.297 929.25,152.297" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1103.47,479.246)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(-0.166151,0,0,-0.166151,1093.86,492.89)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad40" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M948.302,69.7313 C948.302,69.7313 947.639,62.8073 946.443,59.7555 C945.247,56.7037 943.411,53.9631 941.124,51.4203 C938.837,48.8776 935.974,46.604 932.721,44.4988 C929.469,42.3937 925.703,40.5199 921.607,38.7893 C917.511,37.0586 912.965,35.5258 908.146,34.1149 C903.327,32.7041 898.118,31.4616 892.694,30.3243 C887.27,29.1869 881.516,28.1927 875.602,27.2908 C869.688,26.389 863.502,25.6092 857.212,24.9132 C850.921,24.2173 844.416,23.6265 837.859,23.1152 C831.303,22.6039 824.587,22.1851 817.873,21.8457 C811.159,21.5062 804.341,21.2506 797.575,21.0785 C790.809,20.9064 783.992,20.8138 777.278,20.8129 C770.564,20.8119 763.852,20.8904 757.291,21.0729 C750.73,21.2554 744.222,21.5213 737.913,21.9079 C731.604,22.2944 725.397,22.7726 719.436,23.3922 C713.475,24.0118 707.666,24.7354 702.148,25.6253 C696.629,26.5153 691.31,27.5259 686.325,28.7319 C681.341,29.938 676.602,31.2854 672.241,32.8617 C667.88,34.4379 663.81,36.1805 660.159,38.1894 C656.508,40.1983 653.192,42.4027 650.337,44.9151 C647.481,47.4274 645.003,50.1686 643.024,53.2636 C641.045,56.3586 639.486,59.72 638.464,63.4852 C637.442,67.2505 636.893,75.8552 636.893,75.8552" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(-0.166151,0,0,-0.166151,1054.9,466.545)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1106.64,465.528)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad41" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M740.684,794.834 C740.684,794.834 737.254,794.841 735.509,794.841 C733.763,794.841 731.997,794.845 730.21,794.833 C728.423,794.821 726.614,794.807 724.786,794.771 C722.958,794.735 721.108,794.69 719.241,794.618 C717.374,794.546 715.486,794.459 713.584,794.341 C711.681,794.223 709.76,794.084 707.828,793.91 C705.896,793.736 703.946,793.535 701.991,793.297 C700.037,793.058 698.068,792.789 696.099,792.479 C694.13,792.168 692.152,791.823 690.179,791.434 C688.207,791.045 686.229,790.618 684.266,790.146 C682.302,789.673 680.339,789.159 678.397,788.598 C676.456,788.038 674.521,787.433 672.617,786.781 C670.713,786.129 668.824,785.431 666.975,784.685 C665.126,783.939 663.299,783.146 661.523,782.304 C659.748,781.463 658.004,780.574 656.322,779.638 C654.641,778.702 653,777.717 651.435,776.687 C649.869,775.656 648.356,774.578 646.93,773.454 C645.505,772.331 644.142,771.161 642.882,769.948 C641.621,768.735 640.436,767.477 639.368,766.178 C638.3,764.88 637.321,763.537 636.474,762.158 C635.627,760.779 634.883,759.358 634.288,757.905 C633.692,756.451 633.214,754.959 632.903,753.438 C632.591,751.917 632.418,748.779 632.418,748.779" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1054.15,578.352)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(0.166151,0,0,0.166151,1072.14,586.004)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad42" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M797.977,493.99 C797.977,493.99 797.977,496.237 797.977,497.361 C797.977,498.485 797.977,499.609 797.977,500.732 C797.977,501.856 797.977,502.98 797.977,504.104 C797.977,505.228 797.977,506.351 797.977,507.475 C797.977,508.599 797.977,509.723 797.977,510.847 C797.977,511.97 797.977,513.094 797.977,514.218 C797.977,515.342 797.977,516.465 797.977,517.589 C797.977,518.713 797.977,519.837 797.977,520.961 C797.977,522.084 797.977,523.208 797.977,524.332 C797.977,525.456 797.977,526.58 797.977,527.703 C797.977,528.827 797.977,529.951 797.977,531.075 C797.977,532.199 797.977,533.322 797.977,534.446 C797.977,535.57 797.977,536.694 797.977,537.818 C797.977,538.941 797.977,540.065 797.977,541.189 C797.977,542.313 797.977,543.437 797.977,544.56 C797.977,545.684 797.977,546.808 797.977,547.932 C797.977,549.056 797.977,550.179 797.977,551.303 C797.977,552.427 797.977,553.551 797.977,554.674 C797.977,555.798 797.977,556.922 797.977,558.046 C797.977,559.17 797.977,560.293 797.977,561.417 C797.977,562.541 797.977,563.665 797.977,564.789 C797.977,565.912 797.977,567.036 797.977,568.16 C797.977,569.284 797.977,571.531 797.977,571.531" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(-0.166151,0,0,-0.166151,1081.66,548.902)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1081.66,536.019)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad43" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M1118.12,448.782 C1118.12,448.782 1118.24,439.339 1118.39,434.628 C1118.55,429.918 1118.81,425.239 1119.08,420.517 C1119.35,415.796 1119.69,411.077 1120.01,406.301 C1120.33,401.525 1120.69,396.726 1121.01,391.86 C1121.34,386.994 1121.67,382.086 1121.94,377.106 C1122.22,372.126 1122.48,367.089 1122.66,361.98 C1122.84,356.871 1122.99,351.695 1123.04,346.452 C1123.09,341.209 1123.08,335.894 1122.96,330.522 C1122.84,325.15 1122.65,319.706 1122.33,314.221 C1122.01,308.735 1121.6,303.182 1121.05,297.607 C1120.5,292.032 1119.85,286.4 1119.05,280.77 C1118.25,275.141 1117.33,269.469 1116.26,263.83 C1115.18,258.191 1113.98,252.529 1112.62,246.935 C1111.26,241.34 1109.76,235.748 1108.1,230.262 C1106.45,224.777 1104.64,219.323 1102.67,214.021 C1100.71,208.719 1098.59,203.483 1096.32,198.449 C1094.04,193.414 1091.61,188.486 1089.03,183.813 C1086.44,179.14 1083.7,174.618 1080.81,170.41 C1077.93,166.203 1074.88,162.196 1071.7,158.568 C1068.52,154.941 1065.18,151.568 1061.71,148.643 C1058.25,145.719 1054.63,143.109 1050.9,141.021 C1047.17,138.934 1043.3,137.225 1039.32,136.118 C1035.35,135.012 1027.04,134.38 1027.04,134.38" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1119.72,476.269)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1134.85,528.507)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad44" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M976.699,653.533 C976.699,653.533 976.407,658.043 975.878,660.1 C975.35,662.157 974.539,664.07 973.528,665.875 C972.518,667.68 971.253,669.353 969.815,670.93 C968.377,672.507 966.712,673.964 964.901,675.336 C963.09,676.709 961.08,677.974 958.949,679.166 C956.817,680.359 954.513,681.456 952.113,682.493 C949.714,683.53 947.167,684.484 944.55,685.39 C941.933,686.296 939.195,687.131 936.41,687.931 C933.625,688.732 930.744,689.473 927.84,690.192 C924.937,690.912 921.962,691.584 918.988,692.248 C916.013,692.911 912.992,693.541 909.994,694.174 C906.995,694.808 903.974,695.419 900.997,696.048 C898.021,696.677 895.045,697.297 892.135,697.947 C889.225,698.598 886.338,699.252 883.539,699.949 C880.74,700.647 877.986,701.362 875.341,702.133 C872.696,702.904 870.117,703.706 867.667,704.578 C865.217,705.449 862.855,706.364 860.641,707.363 C858.427,708.361 856.322,709.417 854.384,710.569 C852.447,711.722 850.638,712.944 849.015,714.278 C847.393,715.611 845.918,717.028 844.649,718.57 C843.379,720.112 842.277,721.751 841.396,723.529 C840.516,725.307 839.822,727.196 839.368,729.238 C838.913,731.279 838.668,735.779 838.668,735.779" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(-0.166151,0,0,-0.166151,1088.42,576.192)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,-0.166151,0.166151,1.01738e-17,1111.36,562.527)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad45" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,949.078,453.942)">
+              <path d="M633.962,666.84 C633.962,666.84 633.962,665.55 633.962,664.873 C633.962,664.196 633.962,663.491 633.962,662.778 C633.962,662.065 633.962,661.332 633.962,660.595 C633.962,659.858 633.962,659.107 633.962,658.357 C633.962,657.608 633.962,656.85 633.962,656.096 C633.962,655.343 633.962,654.587 633.962,653.839 C633.962,653.09 633.962,652.343 633.962,651.607 C633.962,650.871 633.962,650.139 633.962,649.421 C633.962,648.702 633.962,647.991 633.962,647.295 C633.962,646.598 633.962,645.912 633.962,645.241 C633.962,644.57 633.962,643.911 633.962,643.267 C633.962,642.623 633.962,641.993 633.962,641.377 C633.962,640.76 633.962,640.159 633.962,639.57 C633.962,638.981 633.962,638.406 633.962,637.842 C633.962,637.279 633.962,636.729 633.962,636.187 C633.962,635.646 633.962,635.117 633.962,634.593 C633.962,634.069 633.962,633.555 633.962,633.043 C633.962,632.531 633.962,632.027 633.962,631.52 C633.962,631.013 633.962,630.511 633.962,630 C633.962,629.49 633.962,628.98 633.962,628.457 C633.962,627.933 633.962,627.406 633.962,626.859 C633.962,626.311 633.962,625.756 633.962,625.172 C633.962,624.589 633.962,623.359 633.962,623.359" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.75" stroke="#4a549a" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(0.166151,0,0,0.166151,1054.41,557.513)">
+              <path d="M-2,0 L2,0 L0,-8 L-2,0 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <g clip-path="none" fill="none" opacity="0.0075" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="6.01864" transform="matrix(1.01738e-17,0.166151,-0.166151,1.01738e-17,1054.41,564.738)">
+              <path d="M0,0 L1,0 L1,1 L0,1 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad48" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+              <clipPath id="clip48">
+                <path d="M-3,-97 L242,-97 L242,97 L-3,97 L-3,-97 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip48)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,943,535)">
+              <text fill="#e60000" fill-opacity="1" font-family="Arial" font-size="9" font-style="normal" font-weight="400" stroke="none" textLength="21.9844" x="0" xml:space="preserve" y="3">comd</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <defs>
+              <linearGradient gradientUnits="objectBoundingBox" id="grad49" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+                <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,940,438)">
+              <path d="M0,15 C0,6.71573 6.71573,0 15,0 L230,0 C238.284,0 245,6.71573 245,15 L245,179 C245,187.284 238.284,194 230,194 L15,194 C6.71573,194 0,187.284 0,179 L0,15 z" fill-rule="nonzero" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g id="TB3_PTPPTecat:27835#out:1">
+        <!--RAWSTRING-->
+        <g data-tags="PathIntersectionsEnabledTag">
+          <defs>
+            <linearGradient gradientUnits="objectBoundingBox" id="grad50" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0.2" stop-opacity="1" stop-color="#f3e8a9"/>
+              <stop offset="1" stop-opacity="1" stop-color="#c5b246"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="none" fill="#e60000" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,940,535)">
+            <path d="M0,0 L-8,-4 L-8,4 L0,0 z" fill-rule="nonzero" vector-effect="none"/>
+          </g>
+          <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,0,0)">
+            <path d="M920,535 L932,535" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+    </g>
+  </g>
+  <!--generated on windows @ 2025-04-28 19:25:18 中国标准时间-->
+</svg>

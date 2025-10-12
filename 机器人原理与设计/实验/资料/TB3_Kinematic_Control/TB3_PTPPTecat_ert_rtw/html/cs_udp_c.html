@@ -1,0 +1,254 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>RTW Report - cs_udp.c</title>
+<link rel="stylesheet" type="text/css" href="rtwreport.css"></link><script language="JavaScript" type="text/javascript" src="rtwreport_utils.js"></script>
+<SCRIPT type="text/javascript" language="JavaScript" src="slwebview.js"></SCRIPT>
+<SCRIPT type="text/javascript" language="JavaScript" src="id_mapping.js"></SCRIPT>
+<SCRIPT type="text/javascript" src="rtwannotate.js"></SCRIPT>
+</head>
+<body bgcolor="#eeeeee" onload="try {if (top) { if (top.rtwFileOnLoad) top.rtwFileOnLoad(window.document); else local_onload();}} catch(err) {};if (typeof rtwannotate === 'function') {rtwannotate('cs_udp_c_cov.xml');}">
+<p>
+<table border="0" cellspacing="0" cellpadding="6" width="100%%" height="100%%"><tr><td width="100%%" valign="top" bgcolor="#ffffff">
+<h4>File: <a href="../../../../../../../ProgramFiles/Polyspace/R2020b/toolbox/cspace-rt/shared/src_ml/extern/src/cs_udp.c" target="rtwreport_document_frame" id="linkToText_plain">cs_udp.c</a></h4>
+<pre id="RTWcode">
+<span><a class="LN" name="1">    1   </a><span class="CT">//</span>
+</span><span><a class="LN" name="2">    2   </a><span class="CT">// Created by Administrator on 2022/8/26.</span>
+</span><span><a class="LN" name="3">    3   </a><span class="CT">//</span>
+</span><span><a class="LN" name="4">    4   </a>
+</span><span><a class="LN" name="5">    5   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&quot;cs_udp.h&quot;</font>
+</span><span><a class="LN" name="6">    6   </a>
+</span><span><a class="LN" name="7">    7   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;stdio.h&gt;</font>
+</span><span><a class="LN" name="8">    8   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;ctype.h&gt;</font>
+</span><span><a class="LN" name="9">    9   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;string.h&gt;</font>
+</span><span><a class="LN" name="10">   10   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;arpa/inet.h&gt;</font>
+</span><span><a class="LN" name="11">   11   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;unistd.h&gt;</font>
+</span><span><a class="LN" name="12">   12   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;stdlib.h&gt;</font>
+</span><span><a class="LN" name="13">   13   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;errno.h&gt;</font>
+</span><span><a class="LN" name="14">   14   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;sys/socket.h&gt;</font>
+</span><span><a class="LN" name="15">   15   </a><font color="#992211">#</font><span class="PP">include</span> <font color="#992211">&lt;fcntl.h&gt;</font>
+</span><span><a class="LN" name="16">   16   </a>
+</span><span><a class="LN" name="17">   17   </a>
+</span><span><a class="LN" name="18">   18   </a><font color="#992211">#</font><span class="PP">define</span> CS_MAX_UDP_CONTEXT          20
+</span><span><a class="LN" name="19">   19   </a>
+</span><span><a class="LN" name="20">   20   </a><span class="KW">typedef</span> <span class="KW">struct</span> <b>{</b>
+</span><span><a class="LN" name="21">   21   </a>    <span class="DT">int</span> fd;
+</span><span><a class="LN" name="22">   22   </a>    <span class="KW">struct</span> sockaddr_in remote;
+</span><span><a class="LN" name="23">   23   </a><b>}</b><a name="type_cs_udp_context">cs_udp_context</a>;
+</span><span><a class="LN" name="24">   24   </a>
+</span><span><a class="LN" name="25">   25   </a><span class="KW">typedef</span> <span class="KW">struct</span> <b>{</b>
+</span><span><a class="LN" name="26">   26   </a>    <span class="DT">int</span> fd;
+</span><span><a class="LN" name="27">   27   </a>    <span class="DT">int</span> refs;
+</span><span><a class="LN" name="28">   28   </a>    <span class="DT">char</span> local_ip[16];
+</span><span><a class="LN" name="29">   29   </a>    <span class="DT">int</span> local_port;
+</span><span><a class="LN" name="30">   30   </a><b>}</b><a name="type_cs_udp_local_context">cs_udp_local_context</a>;
+</span><span><a class="LN" name="31">   31   </a>
+</span><span><a class="LN" name="32">   32   </a><span class="KW">typedef</span> <span class="KW">struct</span> <b>{</b>
+</span><span><a class="LN" name="33">   33   </a>    <a href="#type_cs_udp_local_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_local_context');" target="_self"><font color="#1122aa">cs_udp_local_context</font></a> local[CS_MAX_UDP_CONTEXT];
+</span><span><a class="LN" name="34">   34   </a><b>}</b><a name="type_cs_udp_context_manager">cs_udp_context_manager</a>;
+</span><span><a class="LN" name="35">   35   </a>
+</span><span><a class="LN" name="36">   36   </a><span class="DT">static</span> <a href="#type_cs_udp_context_manager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context_manager');" target="_self"><font color="#1122aa">cs_udp_context_manager</font></a> <a name="var_gManager">gManager</a> = <b>{</b>0<b>}</b>;
+</span><span><a class="LN" name="37">   37   </a>
+</span><span><a class="LN" name="38">   38   </a><span class="DT">static</span> <a href="#type_cs_udp_local_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_local_context');" target="_self"><font color="#1122aa">cs_udp_local_context</font></a> * <a name="fcn___context_ref">__context_ref</a>(<span class="DT">const</span> <span class="DT">char</span> *local_ip, <span class="DT">int</span> local_port) <b>{</b>
+</span><span><a class="LN" name="39">   39   </a>	<span class="DT">int</span> i = 0;
+</span><span><a class="LN" name="40">   40   </a>    <span class="KW">if</span> (!local_port) <b>{</b>
+</span><span><a class="LN" name="41">   41   </a>        <span class="KW">return</span> 0;
+</span><span><a class="LN" name="42">   42   </a>    <b>}</b>
+</span><span><a class="LN" name="43">   43   </a>
+</span><span><a class="LN" name="44">   44   </a>    <span class="KW">for</span> ( i = 0; i &lt; CS_MAX_UDP_CONTEXT; i++) <b>{</b>
+</span><span><a class="LN" name="45">   45   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs &lt; 1) <b>{</b>
+</span><span><a class="LN" name="46">   46   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="47">   47   </a>        <b>}</b>
+</span><span><a class="LN" name="48">   48   </a>
+</span><span><a class="LN" name="49">   49   </a>        <span class="KW">if</span> (local_ip &amp;&amp; strcmp(<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].local_ip, local_ip) != 0 ) <b>{</b>
+</span><span><a class="LN" name="50">   50   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="51">   51   </a>        <b>}</b>
+</span><span><a class="LN" name="52">   52   </a>
+</span><span><a class="LN" name="53">   53   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].local_port != local_port) <b>{</b>
+</span><span><a class="LN" name="54">   54   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="55">   55   </a>        <b>}</b>
+</span><span><a class="LN" name="56">   56   </a>
+</span><span><a class="LN" name="57">   57   </a>        <a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs ++;
+</span><span><a class="LN" name="58">   58   </a>        <span class="KW">return</span> &amp;<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i];
+</span><span><a class="LN" name="59">   59   </a>    <b>}</b>
+</span><span><a class="LN" name="60">   60   </a>
+</span><span><a class="LN" name="61">   61   </a>    <span class="KW">return</span> 0;
+</span><span><a class="LN" name="62">   62   </a><b>}</b>
+</span><span><a class="LN" name="63">   63   </a>
+</span><span><a class="LN" name="64">   64   </a><span class="DT">static</span> <span class="DT">int</span> <a name="fcn___context_unref">__context_unref</a>(<span class="DT">int</span> fd) <b>{</b>
+</span><span><a class="LN" name="65">   65   </a>	<span class="DT">int</span> i = 0;
+</span><span><a class="LN" name="66">   66   </a>    <span class="KW">if</span> (!fd) <b>{</b>
+</span><span><a class="LN" name="67">   67   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="68">   68   </a>    <b>}</b>
+</span><span><a class="LN" name="69">   69   </a>
+</span><span><a class="LN" name="70">   70   </a>    <span class="KW">for</span> ( i = 0; i &lt; CS_MAX_UDP_CONTEXT; i++) <b>{</b>
+</span><span><a class="LN" name="71">   71   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs &lt; 1) <b>{</b>
+</span><span><a class="LN" name="72">   72   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="73">   73   </a>        <b>}</b>
+</span><span><a class="LN" name="74">   74   </a>
+</span><span><a class="LN" name="75">   75   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].fd != fd) <b>{</b>
+</span><span><a class="LN" name="76">   76   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="77">   77   </a>        <b>}</b>
+</span><span><a class="LN" name="78">   78   </a>
+</span><span><a class="LN" name="79">   79   </a>        <a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs --;
+</span><span><a class="LN" name="80">   80   </a>
+</span><span><a class="LN" name="81">   81   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs &lt; 1) <b>{</b>
+</span><span><a class="LN" name="82">   82   </a>            close(<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].fd);
+</span><span><a class="LN" name="83">   83   </a>            memset(&amp;<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i], 0, <span class="KW">sizeof</span>(<a href="#type_cs_udp_local_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_local_context');" target="_self"><font color="#1122aa">cs_udp_local_context</font></a>));
+</span><span><a class="LN" name="84">   84   </a>        <b>}</b>
+</span><span><a class="LN" name="85">   85   </a>
+</span><span><a class="LN" name="86">   86   </a>        <span class="KW">return</span> 0;
+</span><span><a class="LN" name="87">   87   </a>    <b>}</b>
+</span><span><a class="LN" name="88">   88   </a>
+</span><span><a class="LN" name="89">   89   </a>    <span class="KW">return</span> -1;
+</span><span><a class="LN" name="90">   90   </a><b>}</b>
+</span><span><a class="LN" name="91">   91   </a>
+</span><span><a class="LN" name="92">   92   </a><span class="DT">static</span> <span class="DT">int</span> <a name="fcn___context_add">__context_add</a>(<span class="DT">int</span> fd, <span class="DT">const</span> <span class="DT">char</span> *local_ip, <span class="DT">int</span> local_port) <b>{</b>
+</span><span><a class="LN" name="93">   93   </a>	<span class="DT">int</span> i = 0;
+</span><span><a class="LN" name="94">   94   </a>    <span class="KW">if</span> (!local_port) <b>{</b>
+</span><span><a class="LN" name="95">   95   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="96">   96   </a>    <b>}</b>
+</span><span><a class="LN" name="97">   97   </a>
+</span><span><a class="LN" name="98">   98   </a>    <span class="KW">for</span> (i = 0; i &lt; CS_MAX_UDP_CONTEXT; i++) <b>{</b>
+</span><span><a class="LN" name="99">   99   </a>        <span class="KW">if</span> (<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs) <b>{</b>
+</span><span><a class="LN" name="100">  100   </a>            <span class="KW">continue</span>;
+</span><span><a class="LN" name="101">  101   </a>        <b>}</b>
+</span><span><a class="LN" name="102">  102   </a>
+</span><span><a class="LN" name="103">  103   </a>        memset(&amp;<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i], 0, <span class="KW">sizeof</span>(<a href="#type_cs_udp_local_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_local_context');" target="_self"><font color="#1122aa">cs_udp_local_context</font></a>));
+</span><span><a class="LN" name="104">  104   </a>        snprintf(<a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].local_ip, 16, <font color="#1122ff">&quot;%s&quot;</font>, local_ip ? local_ip : <font color="#1122ff">&quot;&quot;</font>);
+</span><span><a class="LN" name="105">  105   </a>        <a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].local_port = local_port;
+</span><span><a class="LN" name="106">  106   </a>        <a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].fd = fd;
+</span><span><a class="LN" name="107">  107   </a>        <a href="#var_gManager" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'var_gManager');" target="_self"><font color="#1122aa">gManager</font></a>.local[i].refs = 1;
+</span><span><a class="LN" name="108">  108   </a>
+</span><span><a class="LN" name="109">  109   </a>        <span class="KW">return</span> i;
+</span><span><a class="LN" name="110">  110   </a>    <b>}</b>
+</span><span><a class="LN" name="111">  111   </a>
+</span><span><a class="LN" name="112">  112   </a>    <span class="KW">return</span> -1;
+</span><span><a class="LN" name="113">  113   </a><b>}</b>
+</span><span><a class="LN" name="114">  114   </a>
+</span><span><a class="LN" name="115">  115   </a><span class="DT">static</span> <span class="DT">int</span> <a name="fcn___socket_no_block">__socket_no_block</a>(<span class="DT">int</span> fd) <b>{</b>
+</span><span><a class="LN" name="116">  116   </a>	<span class="DT">const</span> <span class="DT">int</span> flags = fcntl(fd, F_GETFL, 0);
+</span><span><a class="LN" name="117">  117   </a>    <span class="KW">if</span> (flags &lt; 0) <b>{</b>
+</span><span><a class="LN" name="118">  118   </a>        <span class="KW">return</span> flags;
+</span><span><a class="LN" name="119">  119   </a>    <b>}</b>
+</span><span><a class="LN" name="120">  120   </a>    <span class="KW">if</span> (flags &amp; O_NONBLOCK) <b>{</b>
+</span><span><a class="LN" name="121">  121   </a>        <span class="KW">return</span> 0;
+</span><span><a class="LN" name="122">  122   </a>    <b>}</b>
+</span><span><a class="LN" name="123">  123   </a>    <span class="KW">return</span> fcntl(fd, F_SETFL, flags | O_NONBLOCK);
+</span><span><a class="LN" name="124">  124   </a><b>}</b>
+</span><span><a class="LN" name="125">  125   </a>
+</span><span><a class="LN" name="126">  126   </a><span class="DT">int</span> <a name="fcn_cs_udp_init">cs_udp_init</a>(<span class="DT">void</span> *h, <span class="DT">const</span> <span class="DT">char</span> *local_ip, <span class="DT">int</span> local_port, <span class="DT">const</span> <span class="DT">char</span> *remote_ip, <span class="DT">int</span> remote_port) <b>{</b>
+</span><span><a class="LN" name="127">  127   </a>    <span class="KW">if</span> (!h || !remote_ip || remote_port &lt; 0 || remote_port &gt; 65536) <b>{</b>
+</span><span><a class="LN" name="128">  128   </a>        printf(<font color="#1122ff">&quot;Invalid param! \r\n&quot;</font>);
+</span><span><a class="LN" name="129">  129   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="130">  130   </a>    <b>}</b>
+</span><span><a class="LN" name="131">  131   </a>
+</span><span><a class="LN" name="132">  132   </a>    <a href="#type_cs_udp_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context');" target="_self"><font color="#1122aa">cs_udp_context</font></a> *context = h;
+</span><span><a class="LN" name="133">  133   </a>    memset(context, 0, <span class="KW">sizeof</span>(<a href="#type_cs_udp_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context');" target="_self"><font color="#1122aa">cs_udp_context</font></a>));
+</span><span><a class="LN" name="134">  134   </a>    context-&gt;remote.sin_family = AF_INET;
+</span><span><a class="LN" name="135">  135   </a>    context-&gt;remote.sin_port = htons(remote_port);
+</span><span><a class="LN" name="136">  136   </a>    context-&gt;remote.sin_addr.s_addr = inet_addr(remote_ip);
+</span><span><a class="LN" name="137">  137   </a>
+</span><span><a class="LN" name="138">  138   </a>    <a href="#type_cs_udp_local_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_local_context');" target="_self"><font color="#1122aa">cs_udp_local_context</font></a> *local = <a href="#fcn___context_ref" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'fcn___context_ref');" target="_self"><font color="#1122aa">__context_ref</font></a>(local_ip, local_port);
+</span><span><a class="LN" name="139">  139   </a>    <span class="KW">if</span> (local) <b>{</b>
+</span><span><a class="LN" name="140">  140   </a>        context-&gt;fd = local-&gt;fd;
+</span><span><a class="LN" name="141">  141   </a>    <b>}</b> <span class="KW">else</span> <b>{</b>
+</span><span><a class="LN" name="142">  142   </a>        <span class="DT">int</span> fd = socket(AF_INET, SOCK_DGRAM, 0);
+</span><span><a class="LN" name="143">  143   </a>        <span class="KW">if</span> (fd == -1) <b>{</b>
+</span><span><a class="LN" name="144">  144   </a>            printf(<font color="#1122ff">&quot;socket failed! \r\n&quot;</font>);
+</span><span><a class="LN" name="145">  145   </a>            <span class="KW">return</span> -1;
+</span><span><a class="LN" name="146">  146   </a>        <b>}</b>
+</span><span><a class="LN" name="147">  147   </a>		<a href="#fcn___socket_no_block" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'fcn___socket_no_block');" target="_self"><font color="#1122aa">__socket_no_block</font></a>(fd);
+</span><span><a class="LN" name="148">  148   </a>
+</span><span><a class="LN" name="149">  149   </a>        <span class="KW">if</span> (local_port &gt; 0 &amp;&amp; local_port &lt; 65536) <b>{</b>
+</span><span><a class="LN" name="150">  150   </a>            <span class="KW">struct</span> sockaddr_in addr;
+</span><span><a class="LN" name="151">  151   </a>            addr.sin_family = AF_INET;
+</span><span><a class="LN" name="152">  152   </a>            addr.sin_port = htons(local_port);
+</span><span><a class="LN" name="153">  153   </a>            <span class="KW">if</span> (local_ip) <b>{</b>
+</span><span><a class="LN" name="154">  154   </a>                addr.sin_addr.s_addr = inet_addr(local_ip);
+</span><span><a class="LN" name="155">  155   </a>            <b>}</b> <span class="KW">else</span> <b>{</b>
+</span><span><a class="LN" name="156">  156   </a>                addr.sin_addr.s_addr = INADDR_ANY;
+</span><span><a class="LN" name="157">  157   </a>            <b>}</b>
+</span><span><a class="LN" name="158">  158   </a>            <span class="CT">// 绑定地址结构</span>
+</span><span><a class="LN" name="159">  159   </a>            bind(fd, (<span class="KW">struct</span> sockaddr *) &amp;addr, <span class="KW">sizeof</span>(addr));
+</span><span><a class="LN" name="160">  160   </a>        <b>}</b>
+</span><span><a class="LN" name="161">  161   </a>        context-&gt;fd = fd;
+</span><span><a class="LN" name="162">  162   </a>        <a href="#fcn___context_add" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'fcn___context_add');" target="_self"><font color="#1122aa">__context_add</font></a>(fd, local_ip, local_port);
+</span><span><a class="LN" name="163">  163   </a>    <b>}</b>
+</span><span><a class="LN" name="164">  164   </a>
+</span><span><a class="LN" name="165">  165   </a>    printf(<font color="#1122ff">&quot;udp init ok \r\n&quot;</font>);
+</span><span><a class="LN" name="166">  166   </a>
+</span><span><a class="LN" name="167">  167   </a>    <span class="KW">return</span> 0;
+</span><span><a class="LN" name="168">  168   </a><b>}</b> 
+</span><span><a class="LN" name="169">  169   </a>
+</span><span><a class="LN" name="170">  170   </a><span class="DT">int</span> <a name="fcn_cs_udp_send_to">cs_udp_send_to</a>(<span class="DT">void</span> *h, <span class="DT">void</span> *data, <span class="DT">int</span> data_len) <b>{</b>
+</span><span><a class="LN" name="171">  171   </a>    <a href="#type_cs_udp_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context');" target="_self"><font color="#1122aa">cs_udp_context</font></a> *context = h;
+</span><span><a class="LN" name="172">  172   </a>    <span class="KW">if</span> (!context) <b>{</b>
+</span><span><a class="LN" name="173">  173   </a>        printf(<font color="#1122ff">&quot;invalid context\r\n&quot;</font>);
+</span><span><a class="LN" name="174">  174   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="175">  175   </a>    <b>}</b>
+</span><span><a class="LN" name="176">  176   </a>
+</span><span><a class="LN" name="177">  177   </a>    <span class="KW">if</span> (!context-&gt;fd) <b>{</b>
+</span><span><a class="LN" name="178">  178   </a>        printf(<font color="#1122ff">&quot;invalid context fd\r\n&quot;</font>);
+</span><span><a class="LN" name="179">  179   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="180">  180   </a>    <b>}</b>
+</span><span><a class="LN" name="181">  181   </a>	
+</span><span><a class="LN" name="182">  182   </a>
+</span><span><a class="LN" name="183">  183   </a>    <span class="DT">int</span> ret = sendto(context-&gt;fd, data, data_len, 0, (<span class="KW">struct</span> sockaddr*)&amp;context-&gt;remote, <span class="KW">sizeof</span>(context-&gt;remote));
+</span><span><a class="LN" name="184">  184   </a>	
+</span><span><a class="LN" name="185">  185   </a>	
+</span><span><a class="LN" name="186">  186   </a>	<span class="CT">//char ipAddress[32];</span>
+</span><span><a class="LN" name="187">  187   </a>	<span class="CT">//inet_ntop(AF_INET, &(context-&gt;remote.sin_addr), ipAddress, 32);</span>
+</span><span><a class="LN" name="188">  188   </a>	<span class="CT">//printf("sendto %s:%d len: %d/%d\r\n", ipAddress, context-&gt;remote.sin_port, data_len, ret);</span>
+</span><span><a class="LN" name="189">  189   </a>	<span class="KW">return</span> ret;
+</span><span><a class="LN" name="190">  190   </a><b>}</b>
+</span><span><a class="LN" name="191">  191   </a>
+</span><span><a class="LN" name="192">  192   </a><span class="DT">int</span> <a name="fcn_cs_udp_recv_from">cs_udp_recv_from</a>(<span class="DT">void</span> *h, <span class="DT">void</span> *data, <span class="DT">int</span> data_len) <b>{</b>
+</span><span><a class="LN" name="193">  193   </a>    <a href="#type_cs_udp_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context');" target="_self"><font color="#1122aa">cs_udp_context</font></a> *context = h;
+</span><span><a class="LN" name="194">  194   </a>    <span class="DT">int</span> addr_len = <span class="KW">sizeof</span>(<span class="KW">struct</span> sockaddr_in);
+</span><span><a class="LN" name="195">  195   </a>    <span class="KW">if</span> (!context) <b>{</b>
+</span><span><a class="LN" name="196">  196   </a>        printf(<font color="#1122ff">&quot;invalid context\r\n&quot;</font>);
+</span><span><a class="LN" name="197">  197   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="198">  198   </a>    <b>}</b>
+</span><span><a class="LN" name="199">  199   </a>
+</span><span><a class="LN" name="200">  200   </a>    <span class="KW">if</span> (!context-&gt;fd) <b>{</b>
+</span><span><a class="LN" name="201">  201   </a>        printf(<font color="#1122ff">&quot;invalid context fd\r\n&quot;</font>);
+</span><span><a class="LN" name="202">  202   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="203">  203   </a>    <b>}</b>
+</span><span><a class="LN" name="204">  204   </a>	
+</span><span><a class="LN" name="205">  205   </a>	
+</span><span><a class="LN" name="206">  206   </a>	<span class="DT">int</span> ret = recvfrom(context-&gt;fd, data, data_len, 0, (<span class="KW">struct</span> sockaddr*)&amp;context-&gt;remote, (socklen_t *)&amp;addr_len);
+</span><span><a class="LN" name="207">  207   </a>	
+</span><span><a class="LN" name="208">  208   </a>	<span class="DT">char</span> ipAddress[32];
+</span><span><a class="LN" name="209">  209   </a>	inet_ntop(AF_INET, &amp;(context-&gt;remote.sin_addr), ipAddress, 32);
+</span><span><a class="LN" name="210">  210   </a>	<span class="CT">//printf("recvfrom %s:%d len: %d/%d\r\n", ipAddress, context-&gt;remote.sin_port, data_len, ret);</span>
+</span><span><a class="LN" name="211">  211   </a>	<span class="KW">if</span> (ret &gt; 0) <b>{</b>
+</span><span><a class="LN" name="212">  212   </a>		<span class="DT">int</span> i = 0;
+</span><span><a class="LN" name="213">  213   </a>		<span class="KW">for</span> (i = 0; i &lt; ret; i++) <b>{</b>
+</span><span><a class="LN" name="214">  214   </a>			<span class="KW">if</span> ((i+1) % 16 == 0) <b>{</b>
+</span><span><a class="LN" name="215">  215   </a>				printf(<font color="#1122ff">&quot;\r\n&quot;</font>);
+</span><span><a class="LN" name="216">  216   </a>			<b>}</b>
+</span><span><a class="LN" name="217">  217   </a>			printf(<font color="#1122ff">&quot;%02x &quot;</font>, ((<span class="DT">char</span>*)data)[i]);			
+</span><span><a class="LN" name="218">  218   </a>		<b>}</b>
+</span><span><a class="LN" name="219">  219   </a>		printf(<font color="#1122ff">&quot;\r\n&quot;</font>);
+</span><span><a class="LN" name="220">  220   </a>	<b>}</b>
+</span><span><a class="LN" name="221">  221   </a>	
+</span><span><a class="LN" name="222">  222   </a>	<span class="KW">return</span> ret;
+</span><span><a class="LN" name="223">  223   </a><b>}</b>
+</span><span><a class="LN" name="224">  224   </a>
+</span><span><a class="LN" name="225">  225   </a><span class="DT">int</span> <a name="fcn_cs_udp_uninit">cs_udp_uninit</a>(<span class="DT">void</span> *h) <b>{</b>
+</span><span><a class="LN" name="226">  226   </a>    <a href="#type_cs_udp_context" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'type_cs_udp_context');" target="_self"><font color="#1122aa">cs_udp_context</font></a> *context = h;
+</span><span><a class="LN" name="227">  227   </a>
+</span><span><a class="LN" name="228">  228   </a>    <span class="KW">if</span> (!context) <b>{</b>
+</span><span><a class="LN" name="229">  229   </a>        <span class="KW">return</span> -1;
+</span><span><a class="LN" name="230">  230   </a>    <b>}</b>
+</span><span><a class="LN" name="231">  231   </a>
+</span><span><a class="LN" name="232">  232   </a>    <a href="#fcn___context_unref" onclick="if (top) if (top.docHiliteMe) top.docHiliteMe(window, 'fcn___context_unref');" target="_self"><font color="#1122aa">__context_unref</font></a>(context-&gt;fd);
+</span><span><a class="LN" name="233">  233   </a>
+</span><span><a class="LN" name="234">  234   </a>    <span class="KW">return</span> 0;
+</span><span><a class="LN" name="235">  235   </a>
+</span><span><a class="LN" name="236">  236   </a><b>}</b></pre>
+</td></tr></table>
+</p>
+</body>
+</html>

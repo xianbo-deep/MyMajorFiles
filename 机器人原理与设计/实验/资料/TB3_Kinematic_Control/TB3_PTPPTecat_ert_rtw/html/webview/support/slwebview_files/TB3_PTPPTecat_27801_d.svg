@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" display="inline" height="286.000000px" preserveAspectRatio="xMinYMin meet" viewBox="713.00 345.00 613.00 286.00" width="613.000000px" x="0" y="0" zoomAndPan="disable">
+  <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+    <!--RAWSTRING-->
+    <g id="background" pointer-events="none">
+      <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,0,0)">
+        <path d="M714,346 L1325,346 L1325,630 L714,630 L714,346 z" fill-rule="evenodd" vector-effect="none"/>
+      </g>
+      <!--RAWSTRING-->
+    </g>
+    <!--RAWSTRING-->
+    <g id="TB3_PTPPTecat:27801">
+      <!--RAWSTRING-->
+      <g data-tags="Text">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27838">
+          <g clip-path="none" fill="#ffffff" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,714,483)">
+            <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <defs>
+            <clipPath id="clip5">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip5)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#00b050" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#00b050" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="700" stroke="none" textLength="264" x="1" xml:space="preserve" y="23">控制系统数据写入单位：</text>
+          </g>
+          <defs>
+            <clipPath id="clip6">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip6)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="90" x="1" xml:space="preserve" y="53">PosJoint</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="232.797" xml:space="preserve" y="53">实际位置存储单位</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="424.797" xml:space="preserve" y="53">(</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="432.781" xml:space="preserve" y="53">负载端</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="504.781" xml:space="preserve" y="53">)</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="512.766" xml:space="preserve" y="53">：</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="536.766" xml:space="preserve" y="53">1°</text>
+          </g>
+          <defs>
+            <clipPath id="clip7">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip7)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="109" x="1" xml:space="preserve" y="83">VelocJoint</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="230.188" xml:space="preserve" y="83">实际速度存储单位</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="422.188" xml:space="preserve" y="83">(</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="430.172" xml:space="preserve" y="83">负载端</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="502.172" xml:space="preserve" y="83">)</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="510.156" xml:space="preserve" y="83">：</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="22.9375" x="534.156" xml:space="preserve" y="83">1°</text>
+          </g>
+          <defs>
+            <clipPath id="clip8">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip8)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="18.6562" x="557.094" xml:space="preserve" y="83">/s</text>
+          </g>
+          <defs>
+            <clipPath id="clip9">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip9)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="125" x="1" xml:space="preserve" y="113">TorqueJoint</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="192" x="231.531" xml:space="preserve" y="113">实际力矩存储单位</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="423.531" xml:space="preserve" y="113">(</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="72" x="431.516" xml:space="preserve" y="113">负载端</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="7.98438" x="503.516" xml:space="preserve" y="113">)</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="24" x="511.5" xml:space="preserve" y="113">：</text>
+            <text fill="#000000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="13.3438" x="535.5" xml:space="preserve" y="113">1</text>
+          </g>
+          <defs>
+            <clipPath id="clip10">
+              <path d="M0,0 L611,0 L611,147 L0,147 L0,0 z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#clip10)" fill="#ffffff" fill-opacity="1" opacity="1" stroke="#ff0000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,714,483)">
+            <text fill="#ff0000" fill-opacity="1" font-family="Arial" font-size="24" font-style="normal" font-weight="400" stroke="none" textLength="39.9844" x="548.844" xml:space="preserve" y="113">n.m</text>
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+      <g data-tags="blk">
+        <!--RAWSTRING-->
+        <g id="TB3_PTPPTecat:27837">
+          <g clip-path="none" fill="none" opacity="0.65098" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,949,345)">
+            <image height="56" preserveAspectRatio="none" width="95" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF8AAAA4CAYAAACbvSQXAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABjklEQVR4nO3cvU4CQRiF4RezWrAFFNrQWHn/12RDI8VuAQUUWnwz2V/UCcKJ5DzJZDfEkM2bYUIiMwvgcTSeevdW7pTGsXefx0BFRF4C9ei6vNHD3ptDGvvR9Wz8GlgB6zTyvZVrgDZdm/TaJDwMZ/4aeEnjOV2t3Aewo1u2T8Tsn6iINb6mi7/pDStXE00hwh+IT8JEf+aviBm/AV7TsHJ5xh+JGd9w5svL3LKT479d/THvV15qWmIZmo3/cMsnsiHHF3J8IccXcnwhxxdyfCHHF6oK/35xlaf4nz4vfQPPfCHHF3J8IccXcnwhxxdyfCHHF3J8IccXcnwhxxdyfCHHF3J8IccXcnwhxxdyfCHHF3J8odJfL1z8H3vreOYLOb6Q4ws5vpDjCzm+kOMLVXQbdRti22KND724xDuwJVo2nDl3AYbxW2Lben/3tJXbprEjmn4bf26ndH7NyuWzF/LM3xM9J8bLDgx3T1u58akjPy47eZaP138rN3fezmz8BT5p6q/9+qQpMzMzu4Ev/D9hZrgubOsAAAAASUVORK5CYII=" y="0"/>
+          </g>
+          <g clip-path="none" fill="#ff42d1" fill-opacity="1" opacity="1" stroke="none" stroke-opacity="0" transform="matrix(1,0,0,1,950,346)">
+            <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk">
+            <defs>
+              <clipPath id="clip16">
+                <path d="M-42,-16 L42,-16 L42,29 L-42,29 L-42,-16 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip16)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,992,362)">
+              <text fill="#e60000" fill-opacity="1" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="700" stroke="none" textLength="36.6094" x="-18.2969" xml:space="preserve" y="4">System</text>
+            </g>
+            <defs>
+              <clipPath id="clip17">
+                <path d="M-42,-29 L42,-29 L42,16 L-42,16 L-42,-29 z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#clip17)" fill="none" opacity="1" stroke="#e60000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,992,375)">
+              <text fill="#e60000" fill-opacity="1" font-family="Times New Roman" font-size="12" font-style="normal" font-weight="700" stroke="none" textLength="41.9688" x="-20.9844" xml:space="preserve" y="4">Outputs</text>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+          <g data-tags="blk frame">
+            <g clip-path="none" fill="none" opacity="1" stroke="#e60000" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,950,346)">
+              <path d="M0,0 L84,0 L84,45 L0,45 L0,0 z" fill-rule="evenodd" vector-effect="none"/>
+            </g>
+            <!--RAWSTRING-->
+          </g>
+          <!--RAWSTRING-->
+        </g>
+        <!--RAWSTRING-->
+      </g>
+      <!--RAWSTRING-->
+    </g>
+  </g>
+  <!--generated on windows @ 2025-04-28 19:25:17 中国标准时间-->
+</svg>
